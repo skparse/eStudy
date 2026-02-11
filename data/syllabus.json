@@ -1,0 +1,86 @@
+{
+  "title": "UGC-NET Computer Science and Applications",
+  "version": "2024",
+  "units": [
+    {
+      "id": "unit-01",
+      "number": 1,
+      "title": "Discrete Structures and Optimization",
+      "shortTitle": "Discrete Structures",
+      "color": "#3b82f6",
+      "chaptersFile": "data/units/unit-01.json"
+    },
+    {
+      "id": "unit-02",
+      "number": 2,
+      "title": "Computer System Architecture",
+      "shortTitle": "System Architecture",
+      "color": "#f59e0b",
+      "chaptersFile": "data/units/unit-02.json"
+    },
+    {
+      "id": "unit-03",
+      "number": 3,
+      "title": "Programming Languages and Computer Graphics",
+      "shortTitle": "Languages & Graphics",
+      "color": "#10b981",
+      "chaptersFile": "data/units/unit-03.json"
+    },
+    {
+      "id": "unit-04",
+      "number": 4,
+      "title": "Database Management Systems",
+      "shortTitle": "DBMS",
+      "color": "#8b5cf6",
+      "chaptersFile": "data/units/unit-04.json"
+    },
+    {
+      "id": "unit-05",
+      "number": 5,
+      "title": "System Software and Operating System",
+      "shortTitle": "OS & System Software",
+      "color": "#ef4444",
+      "chaptersFile": "data/units/unit-05.json"
+    },
+    {
+      "id": "unit-06",
+      "number": 6,
+      "title": "Software Engineering",
+      "shortTitle": "Software Engineering",
+      "color": "#06b6d4",
+      "chaptersFile": "data/units/unit-06.json"
+    },
+    {
+      "id": "unit-07",
+      "number": 7,
+      "title": "Data Structures and Algorithms",
+      "shortTitle": "DSA",
+      "color": "#f97316",
+      "chaptersFile": "data/units/unit-07.json"
+    },
+    {
+      "id": "unit-08",
+      "number": 8,
+      "title": "Theory of Computation and Compilers",
+      "shortTitle": "TOC & Compilers",
+      "color": "#ec4899",
+      "chaptersFile": "data/units/unit-08.json"
+    },
+    {
+      "id": "unit-09",
+      "number": 9,
+      "title": "Data Communication and Computer Networks",
+      "shortTitle": "Networks",
+      "color": "#14b8a6",
+      "chaptersFile": "data/units/unit-09.json"
+    },
+    {
+      "id": "unit-10",
+      "number": 10,
+      "title": "Artificial Intelligence",
+      "shortTitle": "AI",
+      "color": "#6366f1",
+      "chaptersFile": "data/units/unit-10.json"
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "unitId": "unit-09",
+  "unitTitle": "Data Communication and Computer Networks",
+  "chapters": [
+    {
+      "id": "ch-01",
+      "number": 1,
+      "title": "Data Communication Basics",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Communication Modes",
+          "contentPath": "content/unit-09/chapter-01/communication-modes.md",
+          "keywords": ["simplex", "half-duplex", "full-duplex", "transmission modes"]
+        },
+        {
+          "id": "st-02",
+          "title": "Signals and Transmission",
+          "contentPath": "content/unit-09/chapter-01/signals-transmission.md",
+          "keywords": ["analog signal", "digital signal", "bandwidth", "throughput", "latency"]
+        },
+        {
+          "id": "st-03",
+          "title": "Transmission Impairments",
+          "contentPath": "content/unit-09/chapter-01/transmission-impairments.md",
+          "keywords": ["attenuation", "distortion", "noise", "SNR", "signal degradation"]
+        }
+      ]
+    },
+    {
+      "id": "ch-02",
+      "number": 2,
+      "title": "Network Topologies",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "LAN Technologies",
+          "contentPath": "content/unit-09/chapter-02/lan-technologies.md",
+          "keywords": ["LAN", "Ethernet", "bus topology", "star topology", "ring topology", "mesh topology"]
+        },
+        {
+          "id": "st-02",
+          "title": "MAN and WAN",
+          "contentPath": "content/unit-09/chapter-02/man-wan.md",
+          "keywords": ["MAN", "WAN", "metropolitan network", "wide area network", "SONET", "ATM"]
+        },
+        {
+          "id": "st-03",
+          "title": "Wireless Networks",
+          "contentPath": "content/unit-09/chapter-02/wireless-networks.md",
+          "keywords": ["wireless LAN", "Wi-Fi", "Bluetooth", "infrared", "IEEE 802.11"]
+        }
+      ]
+    },
+    {
+      "id": "ch-03",
+      "number": 3,
+      "title": "Network Models",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "OSI Model",
+          "contentPath": "content/unit-09/chapter-03/osi-model.md",
+          "keywords": ["OSI", "seven layers", "encapsulation", "protocol"]
+        },
+        {
+          "id": "st-02",
+          "title": "TCP/IP Model",
+          "contentPath": "content/unit-09/chapter-03/tcp-ip.md",
+          "keywords": ["TCP/IP", "four layers", "internet protocol suite"]
+        }
+      ]
+    },
+    {
+      "id": "ch-04",
+      "number": 4,
+      "title": "Physical Layer",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Transmission Media",
+          "contentPath": "content/unit-09/chapter-04/transmission-media.md",
+          "keywords": ["twisted pair", "coaxial", "fiber optic", "wireless"]
+        },
+        {
+          "id": "st-02",
+          "title": "Data Encoding",
+          "contentPath": "content/unit-09/chapter-04/encoding.md",
+          "keywords": ["NRZ", "Manchester", "4B/5B", "modulation"]
+        },
+        {
+          "id": "st-03",
+          "title": "Multiplexing",
+          "contentPath": "content/unit-09/chapter-04/multiplexing.md",
+          "keywords": ["FDM", "TDM", "WDM", "CDMA"]
+        }
+      ]
+    },
+    {
+      "id": "ch-05",
+      "number": 5,
+      "title": "Data Link Layer",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Error Detection and Correction",
+          "contentPath": "content/unit-09/chapter-05/error-detection.md",
+          "keywords": ["parity", "CRC", "checksum", "Hamming code"]
+        },
+        {
+          "id": "st-02",
+          "title": "Flow Control",
+          "contentPath": "content/unit-09/chapter-05/flow-control.md",
+          "keywords": ["stop-and-wait", "sliding window", "Go-Back-N", "selective repeat"]
+        },
+        {
+          "id": "st-03",
+          "title": "Medium Access Control",
+          "contentPath": "content/unit-09/chapter-05/mac.md",
+          "keywords": ["ALOHA", "CSMA", "CSMA/CD", "CSMA/CA", "token passing"]
+        }
+      ]
+    },
+    {
+      "id": "ch-06",
+      "number": 6,
+      "title": "Network Layer",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "IP Addressing",
+          "contentPath": "content/unit-09/chapter-06/ip-addressing.md",
+          "keywords": ["IPv4", "IPv6", "subnetting", "CIDR", "NAT"]
+        },
+        {
+          "id": "st-02",
+          "title": "Routing Algorithms",
+          "contentPath": "content/unit-09/chapter-06/routing.md",
+          "keywords": ["distance vector", "link state", "RIP", "OSPF", "BGP"]
+        },
+        {
+          "id": "st-03",
+          "title": "Network Protocols",
+          "contentPath": "content/unit-09/chapter-06/network-protocols.md",
+          "keywords": ["IP", "ICMP", "ARP", "RARP", "DHCP"]
+        }
+      ]
+    },
+    {
+      "id": "ch-07",
+      "number": 7,
+      "title": "Transport Layer",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "TCP",
+          "contentPath": "content/unit-09/chapter-07/tcp.md",
+          "keywords": ["TCP", "connection-oriented", "three-way handshake", "flow control", "congestion control"]
+        },
+        {
+          "id": "st-02",
+          "title": "UDP",
+          "contentPath": "content/unit-09/chapter-07/udp.md",
+          "keywords": ["UDP", "connectionless", "datagram", "real-time"]
+        }
+      ]
+    },
+    {
+      "id": "ch-08",
+      "number": 8,
+      "title": "Application Layer",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Application Protocols",
+          "contentPath": "content/unit-09/chapter-08/application-protocols.md",
+          "keywords": ["HTTP", "HTTPS", "WWW", "web protocols"]
+        },
+        {
+          "id": "st-02",
+          "title": "DNS and URL",
+          "contentPath": "content/unit-09/chapter-08/dns-url.md",
+          "keywords": ["DNS", "URL", "domain name", "name resolution", "DNS hierarchy"]
+        },
+        {
+          "id": "st-03",
+          "title": "Email Protocols",
+          "contentPath": "content/unit-09/chapter-08/email-protocols.md",
+          "keywords": ["SMTP", "POP3", "IMAP", "email", "MIME"]
+        },
+        {
+          "id": "st-04",
+          "title": "FTP and TELNET",
+          "contentPath": "content/unit-09/chapter-08/ftp-telnet.md",
+          "keywords": ["FTP", "TELNET", "SSH", "file transfer", "remote login"]
+        }
+      ]
+    },
+    {
+      "id": "ch-09",
+      "number": 9,
+      "title": "Network Security",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Cryptography",
+          "contentPath": "content/unit-09/chapter-09/cryptography.md",
+          "keywords": ["encryption", "symmetric", "asymmetric", "RSA", "DES", "AES"]
+        },
+        {
+          "id": "st-02",
+          "title": "Network Security Protocols",
+          "contentPath": "content/unit-09/chapter-09/security-protocols.md",
+          "keywords": ["SSL", "TLS", "IPSec", "firewall", "VPN"]
+        }
+      ]
+    },
+    {
+      "id": "ch-10",
+      "number": 10,
+      "title": "Mobile Technology",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "GSM Architecture",
+          "contentPath": "content/unit-09/chapter-10/gsm-architecture.md",
+          "keywords": ["GSM", "mobile switching center", "base station", "SIM", "2G"]
+        },
+        {
+          "id": "st-02",
+          "title": "CDMA",
+          "contentPath": "content/unit-09/chapter-10/cdma.md",
+          "keywords": ["CDMA", "spread spectrum", "code division", "WCDMA", "3G"]
+        },
+        {
+          "id": "st-03",
+          "title": "Mobile Computing",
+          "contentPath": "content/unit-09/chapter-10/mobile-computing.md",
+          "keywords": ["mobile computing", "handheld devices", "mobility", "wireless communication"]
+        },
+        {
+          "id": "st-04",
+          "title": "Mobile IP",
+          "contentPath": "content/unit-09/chapter-10/mobile-ip.md",
+          "keywords": ["Mobile IP", "home agent", "foreign agent", "care-of address", "tunneling"]
+        },
+        {
+          "id": "st-05",
+          "title": "Wireless LANs",
+          "contentPath": "content/unit-09/chapter-10/wireless-lans.md",
+          "keywords": ["WLAN", "IEEE 802.11", "WiFi standards", "access point", "BSS", "ESS"]
+        }
+      ]
+    },
+    {
+      "id": "ch-11",
+      "number": 11,
+      "title": "Cloud Computing and IoT",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Cloud Service Models",
+          "contentPath": "content/unit-09/chapter-11/cloud-service-models.md",
+          "keywords": ["SaaS", "PaaS", "IaaS", "cloud computing", "service models"]
+        },
+        {
+          "id": "st-02",
+          "title": "Cloud Deployment",
+          "contentPath": "content/unit-09/chapter-11/cloud-deployment.md",
+          "keywords": ["public cloud", "private cloud", "hybrid cloud", "community cloud", "deployment models"]
+        },
+        {
+          "id": "st-03",
+          "title": "Virtualization",
+          "contentPath": "content/unit-09/chapter-11/virtualization.md",
+          "keywords": ["virtualization", "hypervisor", "VM", "virtual machine", "VMware", "containers"]
+        },
+        {
+          "id": "st-04",
+          "title": "IoT Basics",
+          "contentPath": "content/unit-09/chapter-11/iot-basics.md",
+          "keywords": ["IoT", "Internet of Things", "sensors", "actuators", "smart devices", "MQTT"]
+        }
+      ]
+    }
+  ]
+}

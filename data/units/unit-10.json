@@ -1,0 +1,275 @@
+{
+  "unitId": "unit-10",
+  "unitTitle": "Artificial Intelligence",
+  "chapters": [
+    {
+      "id": "ch-01",
+      "number": 1,
+      "title": "AI Fundamentals",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Introduction to AI",
+          "contentPath": "content/unit-10/chapter-01/ai-intro.md",
+          "keywords": ["artificial intelligence", "intelligent agent", "rationality", "Turing test"]
+        },
+        {
+          "id": "st-02",
+          "title": "Problem Solving Agents",
+          "contentPath": "content/unit-10/chapter-01/problem-solving.md",
+          "keywords": ["agent", "environment", "PEAS", "goal-based", "utility-based"]
+        }
+      ]
+    },
+    {
+      "id": "ch-02",
+      "number": 2,
+      "title": "Search Strategies",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Uninformed Search",
+          "contentPath": "content/unit-10/chapter-02/uninformed-search.md",
+          "keywords": ["BFS", "DFS", "uniform cost", "depth-limited", "iterative deepening"]
+        },
+        {
+          "id": "st-02",
+          "title": "Informed Search",
+          "contentPath": "content/unit-10/chapter-02/informed-search.md",
+          "keywords": ["heuristic", "greedy", "A*", "admissible", "hill climbing"]
+        },
+        {
+          "id": "st-03",
+          "title": "Adversarial Search",
+          "contentPath": "content/unit-10/chapter-02/adversarial-search.md",
+          "keywords": ["minimax", "alpha-beta pruning", "game tree"]
+        }
+      ]
+    },
+    {
+      "id": "ch-03",
+      "number": 3,
+      "title": "Knowledge Representation",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Knowledge Representation Methods",
+          "contentPath": "content/unit-10/chapter-03/knowledge-representation.md",
+          "keywords": ["semantic network", "frame", "script", "ontology"]
+        },
+        {
+          "id": "st-02",
+          "title": "Reasoning Under Uncertainty",
+          "contentPath": "content/unit-10/chapter-03/uncertainty.md",
+          "keywords": ["probability", "Bayesian network", "fuzzy logic", "Dempster-Shafer"]
+        }
+      ]
+    },
+    {
+      "id": "ch-04",
+      "number": 4,
+      "title": "Machine Learning",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "ML Fundamentals",
+          "contentPath": "content/unit-10/chapter-04/ml-basics.md",
+          "keywords": ["supervised", "unsupervised", "reinforcement", "training", "testing"]
+        },
+        {
+          "id": "st-02",
+          "title": "Supervised Learning",
+          "contentPath": "content/unit-10/chapter-04/supervised-learning.md",
+          "keywords": ["classification", "regression", "decision tree", "SVM", "KNN"]
+        },
+        {
+          "id": "st-03",
+          "title": "Unsupervised Learning",
+          "contentPath": "content/unit-10/chapter-04/unsupervised-learning.md",
+          "keywords": ["clustering", "K-means", "hierarchical", "dimensionality reduction", "PCA"]
+        }
+      ]
+    },
+    {
+      "id": "ch-05",
+      "number": 5,
+      "title": "Neural Networks",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Neural Network Basics",
+          "contentPath": "content/unit-10/chapter-05/neural-networks.md",
+          "keywords": ["perceptron", "activation function", "backpropagation", "gradient descent"]
+        },
+        {
+          "id": "st-02",
+          "title": "Deep Learning",
+          "contentPath": "content/unit-10/chapter-05/deep-learning.md",
+          "keywords": ["CNN", "RNN", "LSTM", "deep neural network"]
+        },
+        {
+          "id": "st-03",
+          "title": "Self Organizing Maps",
+          "contentPath": "content/unit-10/chapter-05/self-organizing-maps.md",
+          "keywords": ["SOM", "Kohonen network", "competitive learning", "topology preservation", "clustering"]
+        },
+        {
+          "id": "st-04",
+          "title": "Hopfield Networks",
+          "contentPath": "content/unit-10/chapter-05/hopfield-networks.md",
+          "keywords": ["associative memory", "energy function", "attractor", "content addressable memory"]
+        }
+      ]
+    },
+    {
+      "id": "ch-06",
+      "number": 6,
+      "title": "Expert Systems",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Expert System Architecture",
+          "contentPath": "content/unit-10/chapter-06/expert-systems.md",
+          "keywords": ["knowledge base", "inference engine", "rule-based", "forward chaining", "backward chaining"]
+        }
+      ]
+    },
+    {
+      "id": "ch-07",
+      "number": 7,
+      "title": "Natural Language Processing",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "NLP Basics",
+          "contentPath": "content/unit-10/chapter-07/nlp.md",
+          "keywords": ["tokenization", "parsing", "POS tagging", "named entity recognition", "sentiment analysis"]
+        }
+      ]
+    },
+    {
+      "id": "ch-08",
+      "number": 8,
+      "title": "Planning",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Planning Concepts",
+          "contentPath": "content/unit-10/chapter-08/planning-concepts.md",
+          "keywords": ["classical planning", "state space", "plan", "goal", "action"]
+        },
+        {
+          "id": "st-02",
+          "title": "STRIPS",
+          "contentPath": "content/unit-10/chapter-08/strips.md",
+          "keywords": ["STRIPS", "precondition", "add list", "delete list", "operator"]
+        },
+        {
+          "id": "st-03",
+          "title": "Partial Order Planning",
+          "contentPath": "content/unit-10/chapter-08/partial-order-planning.md",
+          "keywords": ["partial order", "POP", "causal link", "threat", "promotion", "demotion"]
+        },
+        {
+          "id": "st-04",
+          "title": "Goal Stack Planning",
+          "contentPath": "content/unit-10/chapter-08/goal-stack-planning.md",
+          "keywords": ["goal stack", "means-end analysis", "regression planning", "Sussman anomaly"]
+        }
+      ]
+    },
+    {
+      "id": "ch-09",
+      "number": 9,
+      "title": "Multi Agent Systems",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Agent Architecture",
+          "contentPath": "content/unit-10/chapter-09/agent-architecture.md",
+          "keywords": ["reactive agent", "deliberative agent", "BDI", "hybrid architecture"]
+        },
+        {
+          "id": "st-02",
+          "title": "Agent Communication",
+          "contentPath": "content/unit-10/chapter-09/agent-communication.md",
+          "keywords": ["ACL", "KQML", "FIPA", "speech acts", "negotiation"]
+        },
+        {
+          "id": "st-03",
+          "title": "Semantic Web",
+          "contentPath": "content/unit-10/chapter-09/semantic-web.md",
+          "keywords": ["RDF", "OWL", "SPARQL", "linked data", "knowledge graph"]
+        },
+        {
+          "id": "st-04",
+          "title": "Ontologies",
+          "contentPath": "content/unit-10/chapter-09/ontologies.md",
+          "keywords": ["ontology", "taxonomy", "concept", "relation", "inference"]
+        }
+      ]
+    },
+    {
+      "id": "ch-10",
+      "number": 10,
+      "title": "Fuzzy Systems",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Fuzzy Sets and Membership",
+          "contentPath": "content/unit-10/chapter-10/fuzzy-sets.md",
+          "keywords": ["fuzzy set", "membership function", "crisp set", "linguistic variable"]
+        },
+        {
+          "id": "st-02",
+          "title": "Fuzzy Operations",
+          "contentPath": "content/unit-10/chapter-10/fuzzy-operations.md",
+          "keywords": ["fuzzy union", "fuzzy intersection", "fuzzy complement", "t-norm", "t-conorm"]
+        },
+        {
+          "id": "st-03",
+          "title": "Fuzzy Inference",
+          "contentPath": "content/unit-10/chapter-10/fuzzy-inference.md",
+          "keywords": ["Mamdani", "Sugeno", "fuzzy rule", "defuzzification", "centroid"]
+        },
+        {
+          "id": "st-04",
+          "title": "Fuzzy Control Systems",
+          "contentPath": "content/unit-10/chapter-10/fuzzy-control.md",
+          "keywords": ["fuzzy controller", "fuzzification", "rule base", "control surface"]
+        }
+      ]
+    },
+    {
+      "id": "ch-11",
+      "number": 11,
+      "title": "Genetic Algorithms",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "GA Basics",
+          "contentPath": "content/unit-10/chapter-11/ga-basics.md",
+          "keywords": ["genetic algorithm", "chromosome", "population", "evolution", "natural selection"]
+        },
+        {
+          "id": "st-02",
+          "title": "Genetic Operators",
+          "contentPath": "content/unit-10/chapter-11/genetic-operators.md",
+          "keywords": ["selection", "crossover", "mutation", "elitism", "tournament selection"]
+        },
+        {
+          "id": "st-03",
+          "title": "Fitness Functions",
+          "contentPath": "content/unit-10/chapter-11/fitness-functions.md",
+          "keywords": ["fitness function", "objective function", "fitness landscape", "local optima"]
+        },
+        {
+          "id": "st-04",
+          "title": "GA Applications",
+          "contentPath": "content/unit-10/chapter-11/ga-applications.md",
+          "keywords": ["optimization", "scheduling", "TSP", "neural network training", "feature selection"]
+        }
+      ]
+    }
+  ]
+}

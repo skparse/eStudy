@@ -1,0 +1,218 @@
+{
+  "unitId": "unit-03",
+  "unitTitle": "Programming Languages and Computer Graphics",
+  "chapters": [
+    {
+      "id": "ch-01",
+      "number": 1,
+      "title": "Programming Language Concepts",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Language Paradigms",
+          "contentPath": "content/unit-03/chapter-01/paradigms.md",
+          "keywords": ["procedural", "object-oriented", "functional", "logic programming"]
+        },
+        {
+          "id": "st-02",
+          "title": "Data Types and Variables",
+          "contentPath": "content/unit-03/chapter-01/data-types.md",
+          "keywords": ["primitive", "composite", "type checking", "scope", "binding"]
+        },
+        {
+          "id": "st-03",
+          "title": "Control Structures",
+          "contentPath": "content/unit-03/chapter-01/control-structures.md",
+          "keywords": ["selection", "iteration", "recursion", "exception handling"]
+        }
+      ]
+    },
+    {
+      "id": "ch-02",
+      "number": 2,
+      "title": "Object-Oriented Programming",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "OOP Concepts",
+          "contentPath": "content/unit-03/chapter-02/oop-concepts.md",
+          "keywords": ["class", "object", "encapsulation", "inheritance", "polymorphism"]
+        },
+        {
+          "id": "st-02",
+          "title": "Advanced OOP",
+          "contentPath": "content/unit-03/chapter-02/advanced-oop.md",
+          "keywords": ["abstraction", "interface", "composition", "design patterns"]
+        }
+      ]
+    },
+    {
+      "id": "ch-03",
+      "number": 3,
+      "title": "Computer Graphics Fundamentals",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Graphics Basics",
+          "contentPath": "content/unit-03/chapter-03/graphics-basics.md",
+          "keywords": ["pixel", "resolution", "raster", "vector", "frame buffer"]
+        },
+        {
+          "id": "st-02",
+          "title": "Line and Circle Algorithms",
+          "contentPath": "content/unit-03/chapter-03/line-circle.md",
+          "keywords": ["DDA", "Bresenham", "midpoint circle", "scan conversion"]
+        },
+        {
+          "id": "st-03",
+          "title": "Polygon Filling",
+          "contentPath": "content/unit-03/chapter-03/polygon-filling.md",
+          "keywords": ["scan line", "boundary fill", "flood fill"]
+        }
+      ]
+    },
+    {
+      "id": "ch-04",
+      "number": 4,
+      "title": "2D and 3D Transformations",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "2D Transformations",
+          "contentPath": "content/unit-03/chapter-04/2d-transform.md",
+          "keywords": ["translation", "rotation", "scaling", "reflection", "shear"]
+        },
+        {
+          "id": "st-02",
+          "title": "3D Transformations",
+          "contentPath": "content/unit-03/chapter-04/3d-transform.md",
+          "keywords": ["3D rotation", "projection", "viewing", "homogeneous coordinates"]
+        },
+        {
+          "id": "st-03",
+          "title": "Bezier and B-Spline Curves",
+          "contentPath": "content/unit-03/chapter-04/bezier-bspline.md",
+          "keywords": ["Bezier curves", "B-spline", "control points", "curve fitting", "parametric curves"]
+        },
+        {
+          "id": "st-04",
+          "title": "Illumination Models",
+          "contentPath": "content/unit-03/chapter-04/illumination.md",
+          "keywords": ["ambient light", "diffuse reflection", "specular reflection", "Phong model", "shading"]
+        },
+        {
+          "id": "st-05",
+          "title": "Polygon Rendering",
+          "contentPath": "content/unit-03/chapter-04/polygon-rendering.md",
+          "keywords": ["hidden surface removal", "z-buffer", "painter's algorithm", "back-face culling"]
+        }
+      ]
+    },
+    {
+      "id": "ch-05",
+      "number": 5,
+      "title": "Clipping and Windowing",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Clipping Algorithms",
+          "contentPath": "content/unit-03/chapter-05/clipping.md",
+          "keywords": ["Cohen-Sutherland", "Liang-Barsky", "polygon clipping", "viewport"]
+        }
+      ]
+    },
+    {
+      "id": "ch-06",
+      "number": 6,
+      "title": "Programming in C",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "C Basics and Tokens",
+          "contentPath": "content/unit-03/chapter-06/c-basics.md",
+          "keywords": ["tokens", "keywords", "identifiers", "operators", "data types", "variables"]
+        },
+        {
+          "id": "st-02",
+          "title": "Pointers in C",
+          "contentPath": "content/unit-03/chapter-06/pointers.md",
+          "keywords": ["pointer", "address", "dereferencing", "pointer arithmetic", "dynamic memory"]
+        },
+        {
+          "id": "st-03",
+          "title": "File Handling in C",
+          "contentPath": "content/unit-03/chapter-06/file-handling.md",
+          "keywords": ["fopen", "fclose", "fread", "fwrite", "file modes", "binary files"]
+        },
+        {
+          "id": "st-04",
+          "title": "Preprocessors",
+          "contentPath": "content/unit-03/chapter-06/preprocessors.md",
+          "keywords": ["macro", "#define", "#include", "conditional compilation", "header files"]
+        }
+      ]
+    },
+    {
+      "id": "ch-07",
+      "number": 7,
+      "title": "Programming in C++",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "C++ Basics",
+          "contentPath": "content/unit-03/chapter-07/cpp-basics.md",
+          "keywords": ["classes", "objects", "constructors", "destructors", "access specifiers"]
+        },
+        {
+          "id": "st-02",
+          "title": "Templates",
+          "contentPath": "content/unit-03/chapter-07/templates.md",
+          "keywords": ["function templates", "class templates", "generic programming", "template specialization"]
+        },
+        {
+          "id": "st-03",
+          "title": "Exception Handling",
+          "contentPath": "content/unit-03/chapter-07/exception-handling.md",
+          "keywords": ["try", "catch", "throw", "exception classes", "stack unwinding"]
+        },
+        {
+          "id": "st-04",
+          "title": "Streams and Files",
+          "contentPath": "content/unit-03/chapter-07/streams-files.md",
+          "keywords": ["iostream", "fstream", "ifstream", "ofstream", "file operations"]
+        }
+      ]
+    },
+    {
+      "id": "ch-08",
+      "number": 8,
+      "title": "Web Programming",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "HTML and DHTML",
+          "contentPath": "content/unit-03/chapter-08/html-dhtml.md",
+          "keywords": ["HTML tags", "forms", "DHTML", "DOM", "CSS"]
+        },
+        {
+          "id": "st-02",
+          "title": "XML",
+          "contentPath": "content/unit-03/chapter-08/xml.md",
+          "keywords": ["XML syntax", "DTD", "XML Schema", "XPath", "XSLT"]
+        },
+        {
+          "id": "st-03",
+          "title": "JavaScript",
+          "contentPath": "content/unit-03/chapter-08/javascript.md",
+          "keywords": ["variables", "functions", "DOM manipulation", "events", "AJAX"]
+        },
+        {
+          "id": "st-04",
+          "title": "Java Servlets and Applets",
+          "contentPath": "content/unit-03/chapter-08/servlets-applets.md",
+          "keywords": ["servlet lifecycle", "HttpServlet", "applet", "session management", "cookies"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="UGC-NET Computer Science Study Notes">
+    <meta name="theme-color" content="#2563eb">
+    <title>UGC-NET CS Study</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/content.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="app-header">
+        <div class="header-left">
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span class="hamburger"></span>
+            </button>
+            <h1 class="app-title">UGC-NET CS</h1>
+        </div>
+        <div class="search-container">
+            <input type="search" id="searchInput" placeholder="Search topics..." autocomplete="off">
+            <div class="search-results" id="searchResults"></div>
+        </div>
+        <div class="header-right">
+            <button class="view-toggle" id="viewToggle" aria-label="Toggle compact view" title="Toggle compact view">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="3" width="7" height="7"></rect>
+                    <rect x="3" y="14" width="7" height="7"></rect>
+                    <rect x="14" y="14" width="7" height="7"></rect>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Sidebar Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Main Container -->
+    <main class="app-main">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>Syllabus</h2>
+                <button class="collapse-all" id="collapseAll">Collapse All</button>
+            </div>
+            <div class="units-list" id="unitsList">
+                <!-- Dynamically populated -->
+            </div>
+        </nav>
+
+        <!-- Content Area -->
+        <article class="content-area" id="contentArea">
+            <!-- Welcome Screen -->
+            <div class="welcome-screen" id="welcomeScreen">
+                <h2>UGC-NET Computer Science</h2>
+                <p>Select a topic from the sidebar or use search to get started.</p>
+
+                <!-- Units Grid -->
+                <div class="units-grid" id="unitsGrid">
+                    <!-- Dynamically populated -->
+                </div>
+            </div>
+
+            <!-- Content Display -->
+            <div class="content-display" id="contentDisplay" style="display: none;"></div>
+        </article>
+    </main>
+
+    <!-- Breadcrumb Bar -->
+    <div class="breadcrumb-bar" id="breadcrumbBar"></div>
+
+    <!-- Bottom Navigation (Mobile) -->
+    <nav class="bottom-nav" id="bottomNav">
+        <button class="nav-btn nav-prev" id="navPrev" disabled>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            Previous
+        </button>
+        <button class="nav-btn nav-next" id="navNext" disabled>
+            Next
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+        </button>
+    </nav>
+
+    <!-- Back to Home Button -->
+    <button class="back-home" id="backHome" style="display: none;" title="Back to Home">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+        </svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="js/markdown-renderer.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

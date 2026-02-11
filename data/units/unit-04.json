@@ -1,0 +1,243 @@
+{
+  "unitId": "unit-04",
+  "unitTitle": "Database Management Systems",
+  "chapters": [
+    {
+      "id": "ch-01",
+      "number": 1,
+      "title": "Database Concepts",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Database Basics",
+          "contentPath": "content/unit-04/chapter-01/db-basics.md",
+          "keywords": ["database", "DBMS", "data model", "schema", "instance"]
+        },
+        {
+          "id": "st-02",
+          "title": "ER Model",
+          "contentPath": "content/unit-04/chapter-01/er-model.md",
+          "keywords": ["entity", "attribute", "relationship", "ER diagram", "cardinality"]
+        }
+      ]
+    },
+    {
+      "id": "ch-02",
+      "number": 2,
+      "title": "Relational Model",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Relational Model Concepts",
+          "contentPath": "content/unit-04/chapter-02/relational-model.md",
+          "keywords": ["relation", "tuple", "attribute", "domain", "key"]
+        },
+        {
+          "id": "st-02",
+          "title": "Relational Algebra",
+          "contentPath": "content/unit-04/chapter-02/relational-algebra.md",
+          "keywords": ["select", "project", "join", "union", "difference"]
+        },
+        {
+          "id": "st-03",
+          "title": "Relational Calculus",
+          "contentPath": "content/unit-04/chapter-02/relational-calculus.md",
+          "keywords": ["tuple calculus", "domain calculus", "query"]
+        }
+      ]
+    },
+    {
+      "id": "ch-03",
+      "number": 3,
+      "title": "SQL",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "SQL Basics",
+          "contentPath": "content/unit-04/chapter-03/sql-basics.md",
+          "keywords": ["DDL", "DML", "DCL", "CREATE", "INSERT", "SELECT"]
+        },
+        {
+          "id": "st-02",
+          "title": "Advanced SQL",
+          "contentPath": "content/unit-04/chapter-03/advanced-sql.md",
+          "keywords": ["join", "subquery", "aggregate", "GROUP BY", "HAVING"]
+        },
+        {
+          "id": "st-03",
+          "title": "Views and Indexes",
+          "contentPath": "content/unit-04/chapter-03/views-indexes.md",
+          "keywords": ["view", "index", "B-tree", "hash index"]
+        },
+        {
+          "id": "st-04",
+          "title": "SQL Injection and Security",
+          "contentPath": "content/unit-04/chapter-03/sql-security.md",
+          "keywords": ["SQL injection", "parameterized queries", "input validation", "database security", "authentication"]
+        }
+      ]
+    },
+    {
+      "id": "ch-04",
+      "number": 4,
+      "title": "Normalization",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Functional Dependencies",
+          "contentPath": "content/unit-04/chapter-04/functional-dependencies.md",
+          "keywords": ["functional dependency", "closure", "candidate key", "Armstrong axioms"]
+        },
+        {
+          "id": "st-02",
+          "title": "Normal Forms",
+          "contentPath": "content/unit-04/chapter-04/normal-forms.md",
+          "keywords": ["1NF", "2NF", "3NF", "BCNF", "4NF", "5NF", "decomposition"]
+        }
+      ]
+    },
+    {
+      "id": "ch-05",
+      "number": 5,
+      "title": "Transaction Management",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Transactions",
+          "contentPath": "content/unit-04/chapter-05/transactions.md",
+          "keywords": ["ACID", "atomicity", "consistency", "isolation", "durability"]
+        },
+        {
+          "id": "st-02",
+          "title": "Concurrency Control",
+          "contentPath": "content/unit-04/chapter-05/concurrency.md",
+          "keywords": ["lock", "deadlock", "two-phase locking", "timestamp", "serializability"]
+        },
+        {
+          "id": "st-03",
+          "title": "Recovery",
+          "contentPath": "content/unit-04/chapter-05/recovery.md",
+          "keywords": ["log", "checkpoint", "undo", "redo", "ARIES"]
+        }
+      ]
+    },
+    {
+      "id": "ch-06",
+      "number": 6,
+      "title": "NoSQL Databases",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "NoSQL Concepts",
+          "contentPath": "content/unit-04/chapter-06/nosql.md",
+          "keywords": ["NoSQL", "document store", "key-value", "column family", "graph database"]
+        },
+        {
+          "id": "st-02",
+          "title": "NoSQL Query and Optimization",
+          "contentPath": "content/unit-04/chapter-06/nosql-query.md",
+          "keywords": ["MongoDB queries", "aggregation pipeline", "indexing", "query optimization", "sharding"]
+        },
+        {
+          "id": "st-03",
+          "title": "NoSQL in Cloud",
+          "contentPath": "content/unit-04/chapter-06/nosql-cloud.md",
+          "keywords": ["DBaaS", "Amazon DynamoDB", "Azure Cosmos DB", "Google Cloud Datastore", "cloud scalability"]
+        }
+      ]
+    },
+    {
+      "id": "ch-07",
+      "number": 7,
+      "title": "Enhanced Data Models",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Temporal Databases",
+          "contentPath": "content/unit-04/chapter-07/temporal-databases.md",
+          "keywords": ["temporal data", "valid time", "transaction time", "bitemporal", "time-varying data"]
+        },
+        {
+          "id": "st-02",
+          "title": "Multimedia Databases",
+          "contentPath": "content/unit-04/chapter-07/multimedia-databases.md",
+          "keywords": ["multimedia data", "image database", "video database", "audio database", "content-based retrieval"]
+        },
+        {
+          "id": "st-03",
+          "title": "XML and Internet Databases",
+          "contentPath": "content/unit-04/chapter-07/xml-databases.md",
+          "keywords": ["XML", "XPath", "XQuery", "XSLT", "native XML database"]
+        },
+        {
+          "id": "st-04",
+          "title": "Distributed Databases",
+          "contentPath": "content/unit-04/chapter-07/distributed-databases.md",
+          "keywords": ["distributed database", "fragmentation", "replication", "two-phase commit", "CAP theorem"]
+        }
+      ]
+    },
+    {
+      "id": "ch-08",
+      "number": 8,
+      "title": "Data Warehousing and Data Mining",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Data Warehouse Concepts",
+          "contentPath": "content/unit-04/chapter-08/data-warehouse.md",
+          "keywords": ["data warehouse", "ETL", "star schema", "snowflake schema", "data mart"]
+        },
+        {
+          "id": "st-02",
+          "title": "OLAP and OLTP",
+          "contentPath": "content/unit-04/chapter-08/olap-oltp.md",
+          "keywords": ["OLAP", "OLTP", "multidimensional analysis", "cube operations", "roll-up", "drill-down"]
+        },
+        {
+          "id": "st-03",
+          "title": "Association Rules and Classification",
+          "contentPath": "content/unit-04/chapter-08/association-classification.md",
+          "keywords": ["association rules", "Apriori algorithm", "classification", "decision tree", "support", "confidence"]
+        },
+        {
+          "id": "st-04",
+          "title": "Clustering Algorithms",
+          "contentPath": "content/unit-04/chapter-08/clustering.md",
+          "keywords": ["clustering", "K-means", "hierarchical clustering", "DBSCAN", "silhouette coefficient"]
+        },
+        {
+          "id": "st-05",
+          "title": "SVM and KNN",
+          "contentPath": "content/unit-04/chapter-08/svm-knn.md",
+          "keywords": ["SVM", "support vector machine", "KNN", "K-nearest neighbors", "hyperplane", "kernel"]
+        }
+      ]
+    },
+    {
+      "id": "ch-09",
+      "number": 9,
+      "title": "Big Data Systems",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Big Data Characteristics",
+          "contentPath": "content/unit-04/chapter-09/big-data-intro.md",
+          "keywords": ["big data", "5Vs", "volume", "velocity", "variety", "veracity", "value"]
+        },
+        {
+          "id": "st-02",
+          "title": "Hadoop and MapReduce",
+          "contentPath": "content/unit-04/chapter-09/hadoop-mapreduce.md",
+          "keywords": ["Hadoop", "MapReduce", "YARN", "distributed processing", "mapper", "reducer"]
+        },
+        {
+          "id": "st-03",
+          "title": "HDFS",
+          "contentPath": "content/unit-04/chapter-09/hdfs.md",
+          "keywords": ["HDFS", "NameNode", "DataNode", "block replication", "fault tolerance"]
+        }
+      ]
+    }
+  ]
+}

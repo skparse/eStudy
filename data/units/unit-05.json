@@ -1,0 +1,275 @@
+{
+  "unitId": "unit-05",
+  "unitTitle": "System Software and Operating System",
+  "chapters": [
+    {
+      "id": "ch-01",
+      "number": 1,
+      "title": "System Software",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Assemblers",
+          "contentPath": "content/unit-05/chapter-01/assemblers.md",
+          "keywords": ["assembler", "assembly language", "two-pass", "symbol table"]
+        },
+        {
+          "id": "st-02",
+          "title": "Linkers and Loaders",
+          "contentPath": "content/unit-05/chapter-01/linkers-loaders.md",
+          "keywords": ["linker", "loader", "relocation", "dynamic linking"]
+        },
+        {
+          "id": "st-03",
+          "title": "Macro Processors",
+          "contentPath": "content/unit-05/chapter-01/macro.md",
+          "keywords": ["macro", "macro expansion", "conditional assembly"]
+        }
+      ]
+    },
+    {
+      "id": "ch-02",
+      "number": 2,
+      "title": "Operating System Concepts",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "OS Basics",
+          "contentPath": "content/unit-05/chapter-02/os-basics.md",
+          "keywords": ["operating system", "kernel", "shell", "system call"]
+        },
+        {
+          "id": "st-02",
+          "title": "OS Types and Structure",
+          "contentPath": "content/unit-05/chapter-02/os-types.md",
+          "keywords": ["batch", "multiprogramming", "time-sharing", "real-time", "distributed"]
+        }
+      ]
+    },
+    {
+      "id": "ch-03",
+      "number": 3,
+      "title": "Process Management",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Processes and Threads",
+          "contentPath": "content/unit-05/chapter-03/processes.md",
+          "keywords": ["process", "thread", "PCB", "context switch", "IPC"]
+        },
+        {
+          "id": "st-02",
+          "title": "CPU Scheduling",
+          "contentPath": "content/unit-05/chapter-03/scheduling.md",
+          "keywords": ["FCFS", "SJF", "priority", "round robin", "multilevel queue"]
+        },
+        {
+          "id": "st-03",
+          "title": "Process Synchronization",
+          "contentPath": "content/unit-05/chapter-03/synchronization.md",
+          "keywords": ["critical section", "mutex", "semaphore", "monitor", "race condition"]
+        },
+        {
+          "id": "st-04",
+          "title": "Threads and Multithreading",
+          "contentPath": "content/unit-05/chapter-03/threads-multithreading.md",
+          "keywords": ["thread", "multithreading", "user threads", "kernel threads", "thread pool", "pthread"]
+        }
+      ]
+    },
+    {
+      "id": "ch-04",
+      "number": 4,
+      "title": "Deadlocks",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Deadlock Concepts",
+          "contentPath": "content/unit-05/chapter-04/deadlocks.md",
+          "keywords": ["deadlock", "prevention", "avoidance", "detection", "banker's algorithm"]
+        }
+      ]
+    },
+    {
+      "id": "ch-05",
+      "number": 5,
+      "title": "Memory Management",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Memory Allocation",
+          "contentPath": "content/unit-05/chapter-05/memory-allocation.md",
+          "keywords": ["contiguous", "paging", "segmentation", "fragmentation"]
+        },
+        {
+          "id": "st-02",
+          "title": "Virtual Memory",
+          "contentPath": "content/unit-05/chapter-05/virtual-memory.md",
+          "keywords": ["virtual memory", "page fault", "page replacement", "thrashing"]
+        }
+      ]
+    },
+    {
+      "id": "ch-06",
+      "number": 6,
+      "title": "File Systems",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "File System Concepts",
+          "contentPath": "content/unit-05/chapter-06/file-system.md",
+          "keywords": ["file", "directory", "allocation methods", "free space management"]
+        },
+        {
+          "id": "st-02",
+          "title": "Disk Scheduling",
+          "contentPath": "content/unit-05/chapter-06/disk-scheduling.md",
+          "keywords": ["FCFS", "SSTF", "SCAN", "C-SCAN", "LOOK"]
+        },
+        {
+          "id": "st-03",
+          "title": "RAID Structure",
+          "contentPath": "content/unit-05/chapter-06/raid-structure.md",
+          "keywords": ["RAID", "RAID 0", "RAID 1", "RAID 5", "RAID 6", "striping", "mirroring", "parity"]
+        }
+      ]
+    },
+    {
+      "id": "ch-07",
+      "number": 7,
+      "title": "OS Security",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Protection Mechanisms",
+          "contentPath": "content/unit-05/chapter-07/protection-mechanisms.md",
+          "keywords": ["protection", "domain", "access matrix", "capability", "access control list"]
+        },
+        {
+          "id": "st-02",
+          "title": "Access Control",
+          "contentPath": "content/unit-05/chapter-07/access-control.md",
+          "keywords": ["access control", "DAC", "MAC", "RBAC", "permissions", "ACL"]
+        },
+        {
+          "id": "st-03",
+          "title": "System Threats",
+          "contentPath": "content/unit-05/chapter-07/system-threats.md",
+          "keywords": ["threats", "malware", "virus", "worm", "trojan", "ransomware", "buffer overflow"]
+        },
+        {
+          "id": "st-04",
+          "title": "Authentication",
+          "contentPath": "content/unit-05/chapter-07/authentication.md",
+          "keywords": ["authentication", "password", "biometrics", "multi-factor", "Kerberos", "single sign-on"]
+        }
+      ]
+    },
+    {
+      "id": "ch-08",
+      "number": 8,
+      "title": "Virtual Machines",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Virtualization Concepts",
+          "contentPath": "content/unit-05/chapter-08/virtualization-concepts.md",
+          "keywords": ["virtualization", "hypervisor", "VMM", "guest OS", "host OS", "virtual machine"]
+        },
+        {
+          "id": "st-02",
+          "title": "Types of Virtual Machines",
+          "contentPath": "content/unit-05/chapter-08/vm-types.md",
+          "keywords": ["Type 1", "Type 2", "full virtualization", "paravirtualization", "hardware virtualization"]
+        },
+        {
+          "id": "st-03",
+          "title": "VM Implementation",
+          "contentPath": "content/unit-05/chapter-08/vm-implementation.md",
+          "keywords": ["VM implementation", "binary translation", "trap and emulate", "shadow page tables", "VMware", "KVM"]
+        }
+      ]
+    },
+    {
+      "id": "ch-09",
+      "number": 9,
+      "title": "Linux Operating System",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Linux Architecture",
+          "contentPath": "content/unit-05/chapter-09/linux-architecture.md",
+          "keywords": ["Linux", "kernel", "shell", "GNU", "distribution", "monolithic kernel"]
+        },
+        {
+          "id": "st-02",
+          "title": "Linux Kernel and Modules",
+          "contentPath": "content/unit-05/chapter-09/linux-kernel-modules.md",
+          "keywords": ["Linux kernel", "loadable modules", "kernel modules", "insmod", "modprobe", "lsmod"]
+        },
+        {
+          "id": "st-03",
+          "title": "Linux Process Management",
+          "contentPath": "content/unit-05/chapter-09/linux-process-management.md",
+          "keywords": ["Linux processes", "fork", "exec", "wait", "signals", "daemon", "init", "systemd"]
+        },
+        {
+          "id": "st-04",
+          "title": "Linux File Systems",
+          "contentPath": "content/unit-05/chapter-09/linux-file-systems.md",
+          "keywords": ["ext4", "XFS", "Btrfs", "VFS", "inode", "mount", "fstab"]
+        }
+      ]
+    },
+    {
+      "id": "ch-10",
+      "number": 10,
+      "title": "Windows Operating System",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Windows Architecture",
+          "contentPath": "content/unit-05/chapter-10/windows-architecture.md",
+          "keywords": ["Windows", "NT kernel", "HAL", "executive", "subsystem", "user mode", "kernel mode"]
+        },
+        {
+          "id": "st-02",
+          "title": "Windows System Components",
+          "contentPath": "content/unit-05/chapter-10/windows-system-components.md",
+          "keywords": ["Windows services", "registry", "DLL", "process manager", "object manager", "I/O manager"]
+        },
+        {
+          "id": "st-03",
+          "title": "Windows File System",
+          "contentPath": "content/unit-05/chapter-10/windows-file-system.md",
+          "keywords": ["NTFS", "FAT32", "MFT", "file attributes", "permissions", "encryption", "compression"]
+        }
+      ]
+    },
+    {
+      "id": "ch-11",
+      "number": 11,
+      "title": "Distributed Systems",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Distributed OS Concepts",
+          "contentPath": "content/unit-05/chapter-11/distributed-os-concepts.md",
+          "keywords": ["distributed system", "transparency", "scalability", "fault tolerance", "CAP theorem"]
+        },
+        {
+          "id": "st-02",
+          "title": "Communication in Distributed Systems",
+          "contentPath": "content/unit-05/chapter-11/distributed-communication.md",
+          "keywords": ["RPC", "RMI", "message passing", "sockets", "middleware", "publish-subscribe"]
+        },
+        {
+          "id": "st-03",
+          "title": "Distributed File Systems",
+          "contentPath": "content/unit-05/chapter-11/distributed-file-systems.md",
+          "keywords": ["NFS", "AFS", "GFS", "HDFS", "distributed storage", "replication", "consistency"]
+        }
+      ]
+    }
+  ]
+}

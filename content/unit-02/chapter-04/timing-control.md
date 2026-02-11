@@ -1,0 +1,595 @@
+---
+title: "Timing and Control"
+lastUpdated: "2026-02-10"
+---
+
+# Timing and Control
+
+The control unit is the brain of the CPU, coordinating all operations by generating appropriate control signals at the right time. It determines the sequence of micro-operations for each instruction.
+
+---
+
+## Introduction to Control Unit
+
+### Purpose of Control Unit
+
+The control unit:
+1. **Fetches instructions** from memory
+2. **Decodes instructions** to identify operation
+3. **Generates control signals** to execute operations
+4. **Sequences operations** in correct order
+
+### Control Unit Position in CPU
+
+```
+                ┌──────────────────────────────────┐
+                │             CPU                  │
+                │                                  │
+                │  ┌────────────────────────────┐  │
+                │  │       Control Unit         │  │
+                │  │  ┌──────┐   ┌──────────┐   │  │
+                │  │  │  IR  │   │ Timing   │   │  │
+                │  │  │      │   │Generator │   │  │
+                │  │  └──────┘   └──────────┘   │  │
+                │  │       │           │        │  │
+                │  │       v           v        │  │
+                │  │    ┌────────────────┐      │  │
+                │  │    │ Control Signal │      │  │
+                │  │    │   Generator    │      │  │
+                │  │    └────────────────┘      │  │
+                │  └────────────┬───────────────┘  │
+                │               │                  │
+                │  Control Signals to Datapath     │
+                │               │                  │
+                │  ┌────────────┴───────────────┐  │
+                │  │         Datapath           │  │
+                │  │   (Registers, ALU, etc.)   │  │
+                │  └────────────────────────────┘  │
+                └──────────────────────────────────┘
+```
+
+---
+
+## Control Signal Types
+
+### Categories of Control Signals
+
+```
+1. Register Control:
+   - Load signals (which register to load)
+   - Select signals (which register to output)
+
+2. ALU Control:
+   - Operation select (ADD, SUB, AND, etc.)
+   - Source select (which operands)
+
+3. Memory Control:
+   - Read/Write enable
+   - Address selection
+
+4. Sequencing Control:
+   - Next state
+   - Branching conditions
+```
+
+### Example Control Signals
+
+| Signal | Function |
+|--------|----------|
+| PC_load | Load value into PC |
+| PC_inc | Increment PC |
+| IR_load | Load value into IR |
+| MAR_load | Load value into MAR |
+| MBR_load | Load value into MBR |
+| MBR_out | Output MBR to bus |
+| AC_load | Load value into AC |
+| ALU_op | Select ALU operation |
+| Mem_read | Enable memory read |
+| Mem_write | Enable memory write |
+
+---
+
+## Timing Generator
+
+### Clock Signal
+
+```
+The master clock generates regular pulses:
+
+CLK: ___     ___     ___     ___     ___
+    |   |   |   |   |   |   |   |   |   |
+ ───┘   └───┘   └───┘   └───┘   └───┘   └───
+
+Period (T) = 1/frequency
+```
+
+### Timing States
+
+The timing generator creates sequential timing signals:
+
+```
+CLK: ────┐  ┌──┐  ┌──┐  ┌──┐  ┌──┐  ┌──┐
+         └──┘  └──┘  └──┘  └──┘  └──┘  └──
+
+T0:  ────────┐
+             └─────────────────────────────
+
+T1:  ────────────────┐
+                     └─────────────────────
+
+T2:  ────────────────────────┐
+                             └─────────────
+
+T3:  ────────────────────────────────┐
+                                     └─────
+```
+
+### Ring Counter Implementation
+
+```
+4-bit Ring Counter for T0-T3:
+
+           CLK
+            │
+            v
+        ┌───────┐
+ ┌──────│ D  Q  │──────> T0
+ │      └───────┘
+ │      ┌───────┐
+ │──────│ D  Q  │──────> T1
+ │      └───────┘
+ │      ┌───────┐
+ │──────│ D  Q  │──────> T2
+ │      └───────┘
+ │      ┌───────┐
+ └──────│ D  Q  │──────> T3
+        └───────┘
+            │
+            └──── (feedback to first stage)
+
+Initial: 1000
+After T0: 0100 (T1 active)
+After T1: 0010 (T2 active)
+After T2: 0001 (T3 active)
+After T3: 1000 (T0 active) - cycle repeats
+```
+
+---
+
+## Control Unit Implementation
+
+### Two Approaches
+
+```
+┌─────────────────────────────────────────────────────────┐
+│              CONTROL UNIT TYPES                         │
+│                                                         │
+│  ┌───────────────────┐    ┌───────────────────┐        │
+│  │   Hardwired       │    │  Microprogrammed  │        │
+│  │   Control         │    │     Control       │        │
+│  │                   │    │                   │        │
+│  │ - Fixed logic     │    │ - Control memory  │        │
+│  │ - Fast            │    │ - Flexible        │        │
+│  │ - Complex design  │    │ - Slower          │        │
+│  │ - Hard to modify  │    │ - Easy to modify  │        │
+│  │                   │    │                   │        │
+│  └───────────────────┘    └───────────────────┘        │
+└─────────────────────────────────────────────────────────┘
+```
+
+---
+
+## Hardwired Control Unit
+
+### Concept
+
+Control signals generated by combinational logic circuits directly from:
+- Opcode bits
+- Timing signals
+- Status flags
+
+### Basic Structure
+
+```
+                    Instruction Register
+                           │
+                    ┌──────┴──────┐
+                    │    Opcode   │
+                    └──────┬──────┘
+                           │
+                           v
+                    ┌─────────────┐
+                    │   Decoder   │
+                    └──────┬──────┘
+                           │
+         ┌─────────────────┼─────────────────┐
+         │                 │                 │
+         v                 v                 v
+     ┌───────┐        ┌───────┐        ┌───────┐
+     │  D0   │        │  D1   │        │  D2   │  ...
+     │ (LDA) │        │ (STA) │        │ (ADD) │
+     └───┬───┘        └───┬───┘        └───┬───┘
+         │                │                │
+         └────────────────┼────────────────┘
+                          │
+    Timing ──────────>  ┌─┴─┐
+    Signals             │AND│  ────> Control
+    (T0-Tn) ──────────> │   │        Signals
+                        └───┘
+    Status  ──────────>
+    Flags
+```
+
+### Control Signal Generation Example
+
+For instruction execution, control signals are generated by:
+
+```
+Control Signal = f(Opcode, Timing, Flags)
+
+Example: Memory Read signal for LDA during T4
+
+MemRead = D_LDA * T4 + D_ADD * T4 + ...
+          ^            ^
+       LDA decoded   ADD decoded
+
+In Boolean terms:
+MemRead = (IR = LDA AND T4) OR (IR = ADD AND T4) OR ...
+```
+
+### Hardwired Control for Basic Computer
+
+```
+Fetch cycle control signals (common to all instructions):
+
+T0: PC_out, MAR_in
+    Control: MAR_in = T0
+             PC_out = T0
+
+T1: Mem_read, MBR_in, PC_inc
+    Control: Mem_read = T1
+             MBR_in = T1
+             PC_inc = T1
+
+T2: MBR_out, IR_in
+    Control: MBR_out = T2
+             IR_in = T2
+```
+
+### Execute Phase Control (LDA)
+
+```
+LDA (Load Accumulator) execution:
+
+T3: IR_addr_out, MAR_in
+    Control: IR_addr_out = D_LDA * T3
+             MAR_in = D_LDA * T3
+
+T4: Mem_read, MBR_in
+    Control: Mem_read = D_LDA * T4
+             MBR_in = D_LDA * T4
+
+T5: MBR_out, AC_in
+    Control: MBR_out = D_LDA * T5
+             AC_in = D_LDA * T5
+```
+
+### Complete Hardwired Control Circuit
+
+```
+        ┌───────────────────────────────────────────────┐
+        │              HARDWIRED CONTROL                │
+        │                                               │
+        │  ┌─────┐     ┌─────────┐     ┌─────────────┐ │
+ IR ───>│  │Opcode│───>│Instruction│───>│             │ │
+        │  │Decoder│   │ Decoder  │    │  Control    │ │
+        │  └─────┘    └─────────┘     │  Signal     │──>Control
+        │                              │  Generator  │  Signals
+        │  ┌─────────┐                 │  (AND-OR   │ │
+ CLK ──>│  │ Timing  │────────────────>│   Logic)   │ │
+        │  │Generator│                 │             │ │
+        │  └─────────┘                 └─────────────┘ │
+        │                                     ^        │
+        │  ┌─────────┐                        │        │
+        │  │ Status  │────────────────────────┘        │
+        │  │ Flags   │                                 │
+        │  └─────────┘                                 │
+        └───────────────────────────────────────────────┘
+```
+
+---
+
+## Control Equations
+
+### Deriving Control Equations
+
+For each control signal, determine all conditions that activate it:
+
+```
+Signal = (Condition1) + (Condition2) + ...
+
+Where each condition is:
+Condition = (Instruction) * (Timing) * (Status, if any)
+```
+
+### Example: Complete Set for Simple CPU
+
+```
+MAR_load = T0 + D_LDA*T3 + D_STA*T3 + D_ADD*T3
+
+PC_inc = T1
+
+IR_load = T2
+
+Mem_read = T1 + D_LDA*T4 + D_ADD*T4
+
+Mem_write = D_STA*T5
+
+AC_load = D_LDA*T5 + D_ADD*T5 + D_CLA*T3
+
+ALU_add = D_ADD*T5
+```
+
+---
+
+## Timing Considerations
+
+### Setup and Hold Times
+
+```
+         Setup Time    Hold Time
+            │              │
+            │<────>│<─────>│
+            │      │       │
+            │      │       │
+Data: ──────┴──────┴───────┴──────
+                   │
+Clock: ────────────┼───────────────
+                   │
+              Rising Edge
+
+Data must be stable:
+- Setup time before clock edge
+- Hold time after clock edge
+```
+
+### Propagation Delay
+
+```
+                     Propagation Delay
+                  │<─────────────────>│
+                  │                   │
+Input:  ──────────┼───────────────────┼──────────
+                  │                   │
+Output: ──────────┴───────────────────┴──────────
+
+Control signals must account for:
+- Gate delays in control logic
+- Register setup times
+- Memory access times
+```
+
+### Clock Period Calculation
+
+```
+Clock Period >= Max Propagation Delay + Setup Time + Clock Skew
+
+Example:
+- Memory read: 50ns
+- Control logic: 10ns
+- Setup time: 5ns
+- Clock skew: 2ns
+
+Minimum period = 50 + 10 + 5 + 2 = 67ns
+Maximum frequency = 1/67ns ≈ 15 MHz
+```
+
+---
+
+## Comparison: Hardwired vs Microprogrammed
+
+### Hardwired Control
+
+**Advantages:**
+- Faster operation (no memory access for control)
+- Efficient for simple instruction sets
+- Lower cost for small control units
+
+**Disadvantages:**
+- Complex design for complex instruction sets
+- Difficult to modify or debug
+- Longer design time
+
+### Microprogrammed Control
+
+**Advantages:**
+- Easier to design and modify
+- Systematic approach
+- Good for complex instruction sets
+- Easy to add new instructions
+
+**Disadvantages:**
+- Slower (requires control memory access)
+- Requires additional memory
+- Higher cost
+
+### Usage
+
+| Type | Used In |
+|------|---------|
+| Hardwired | RISC processors, simple controllers |
+| Microprogrammed | CISC processors, complex systems |
+| Hybrid | Modern processors (combination) |
+
+---
+
+## Control Unit Design Example
+
+### Simple CPU Control Design
+
+Design control unit for CPU with: LDA, STA, ADD, JMP, HLT
+
+**Step 1: Define Timing**
+
+```
+Fetch: T0, T1, T2
+Execute: T3, T4, T5 (as needed)
+```
+
+**Step 2: List Control Signals**
+
+```
+PC_out, PC_inc, PC_load
+MAR_in
+Mem_read, Mem_write
+MBR_in, MBR_out
+IR_in, IR_addr_out
+AC_in, AC_out
+ALU_add
+HALT
+```
+
+**Step 3: Create Control Equations**
+
+```
+Fetch Phase (all instructions):
+T0: PC_out = T0, MAR_in = T0
+T1: Mem_read = T1, MBR_in = T1, PC_inc = T1
+T2: MBR_out = T2, IR_in = T2
+
+Execute Phase:
+LDA:
+  T3: IR_addr_out = D_LDA*T3, MAR_in = D_LDA*T3
+  T4: Mem_read = D_LDA*T4, MBR_in = D_LDA*T4
+  T5: MBR_out = D_LDA*T5, AC_in = D_LDA*T5
+
+STA:
+  T3: IR_addr_out = D_STA*T3, MAR_in = D_STA*T3
+  T4: AC_out = D_STA*T4, MBR_in = D_STA*T4
+  T5: Mem_write = D_STA*T5
+
+ADD:
+  T3: IR_addr_out = D_ADD*T3, MAR_in = D_ADD*T3
+  T4: Mem_read = D_ADD*T4, MBR_in = D_ADD*T4
+  T5: MBR_out = D_ADD*T5, ALU_add = D_ADD*T5, AC_in = D_ADD*T5
+
+JMP:
+  T3: IR_addr_out = D_JMP*T3, PC_load = D_JMP*T3
+
+HLT:
+  T3: HALT = D_HLT*T3
+```
+
+**Step 4: Combine Equations**
+
+```
+Final Control Equations:
+
+PC_out = T0
+PC_inc = T1
+PC_load = D_JMP*T3
+
+MAR_in = T0 + (D_LDA + D_STA + D_ADD)*T3
+
+Mem_read = T1 + (D_LDA + D_ADD)*T4
+Mem_write = D_STA*T5
+
+MBR_in = T1 + (D_LDA + D_ADD)*T4 + D_STA*T4
+MBR_out = T2 + (D_LDA + D_ADD)*T5
+
+IR_in = T2
+IR_addr_out = (D_LDA + D_STA + D_ADD + D_JMP)*T3
+
+AC_in = (D_LDA + D_ADD)*T5
+AC_out = D_STA*T4
+
+ALU_add = D_ADD*T5
+
+HALT = D_HLT*T3
+```
+
+---
+
+## Solved Examples
+
+### Example 1: Control Signal Derivation
+
+Derive control signal for AC_load in a CPU with LDA, ADD, SUB, AND operations.
+
+**Solution:**
+
+```
+AC is loaded when:
+- LDA completes (T5 of LDA)
+- ADD completes (T5 of ADD)
+- SUB completes (T5 of SUB)
+- AND completes (T5 of AND)
+
+AC_load = D_LDA*T5 + D_ADD*T5 + D_SUB*T5 + D_AND*T5
+
+Simplified:
+AC_load = (D_LDA + D_ADD + D_SUB + D_AND)*T5
+```
+
+### Example 2: Timing Calculation
+
+Calculate minimum clock period if:
+- Gate delay: 2ns
+- Memory access: 100ns
+- Setup time: 5ns
+
+**Solution:**
+
+```
+Critical path (memory read):
+- Control signal generation: 2ns
+- Memory access: 100ns
+- Data setup at register: 5ns
+
+Minimum clock period = 2 + 100 + 5 = 107ns
+Maximum frequency = 1/107ns ≈ 9.3 MHz
+```
+
+---
+
+## Practice Problems
+
+1. Design control equations for a CPU with LDA, STA, ADD, SUB, JMP, JZ instructions.
+
+2. Draw timing diagram showing control signals for ADD instruction.
+
+3. Calculate clock frequency if memory access is 80ns and total logic delay is 15ns.
+
+4. Compare hardwired and microprogrammed control for a 32-instruction CPU.
+
+5. Design a 4-bit ring counter for timing generation.
+
+---
+
+## Key Concepts Summary
+
+| Concept | Description |
+|---------|-------------|
+| Control Unit | Generates control signals for CPU operations |
+| Timing Generator | Creates sequential timing states |
+| Hardwired Control | Logic gates generate control signals |
+| Control Equation | Boolean expression for each control signal |
+| Ring Counter | Generates timing signals T0, T1, T2... |
+
+---
+
+## Exam Tips
+
+1. **Know control signal functions** - what each signal does
+
+2. **Derive control equations** - common exam question
+
+3. **Understand timing** - sequence of operations is critical
+
+4. **Compare implementations** - hardwired vs microprogrammed
+
+5. **Calculate clock periods** - considering all delays
+
+6. **Draw timing diagrams** - shows relationship between signals
+
+7. **Ring counter** - know how it generates timing states

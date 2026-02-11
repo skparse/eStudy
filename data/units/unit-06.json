@@ -1,0 +1,181 @@
+{
+  "unitId": "unit-06",
+  "unitTitle": "Software Engineering",
+  "chapters": [
+    {
+      "id": "ch-01",
+      "number": 1,
+      "title": "Software Development Life Cycle",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "SDLC Models",
+          "contentPath": "content/unit-06/chapter-01/sdlc-models.md",
+          "keywords": ["waterfall", "iterative", "spiral", "agile", "V-model"]
+        },
+        {
+          "id": "st-02",
+          "title": "Agile Methodologies",
+          "contentPath": "content/unit-06/chapter-01/agile.md",
+          "keywords": ["scrum", "kanban", "XP", "sprint", "user story"]
+        },
+        {
+          "id": "st-03",
+          "title": "Formal Methods",
+          "contentPath": "content/unit-06/chapter-01/formal-methods.md",
+          "keywords": ["Z notation", "VDM", "formal specification", "mathematical proof", "verification"]
+        },
+        {
+          "id": "st-04",
+          "title": "Component Based Development",
+          "contentPath": "content/unit-06/chapter-01/component-based-development.md",
+          "keywords": ["CBSE", "software components", "reuse", "composition", "middleware"]
+        }
+      ]
+    },
+    {
+      "id": "ch-02",
+      "number": 2,
+      "title": "Requirements Engineering",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Requirements Analysis",
+          "contentPath": "content/unit-06/chapter-02/requirements.md",
+          "keywords": ["functional", "non-functional", "SRS", "use case", "requirement gathering"]
+        }
+      ]
+    },
+    {
+      "id": "ch-03",
+      "number": 3,
+      "title": "Software Design",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Design Principles",
+          "contentPath": "content/unit-06/chapter-03/design-principles.md",
+          "keywords": ["cohesion", "coupling", "modularity", "abstraction", "SOLID"]
+        },
+        {
+          "id": "st-02",
+          "title": "Design Patterns",
+          "contentPath": "content/unit-06/chapter-03/design-patterns.md",
+          "keywords": ["singleton", "factory", "observer", "strategy", "MVC"]
+        },
+        {
+          "id": "st-03",
+          "title": "UML Diagrams",
+          "contentPath": "content/unit-06/chapter-03/uml.md",
+          "keywords": ["class diagram", "sequence diagram", "use case", "activity diagram"]
+        }
+      ]
+    },
+    {
+      "id": "ch-04",
+      "number": 4,
+      "title": "Software Testing",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Testing Fundamentals",
+          "contentPath": "content/unit-06/chapter-04/testing-basics.md",
+          "keywords": ["verification", "validation", "test case", "test plan"]
+        },
+        {
+          "id": "st-02",
+          "title": "Testing Techniques",
+          "contentPath": "content/unit-06/chapter-04/testing-techniques.md",
+          "keywords": ["black box", "white box", "unit testing", "integration testing", "regression"]
+        },
+        {
+          "id": "st-03",
+          "title": "Testing Levels",
+          "contentPath": "content/unit-06/chapter-04/testing-levels.md",
+          "keywords": ["unit", "integration", "system", "acceptance", "alpha", "beta"]
+        }
+      ]
+    },
+    {
+      "id": "ch-05",
+      "number": 5,
+      "title": "Software Project Management",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Project Planning",
+          "contentPath": "content/unit-06/chapter-05/project-planning.md",
+          "keywords": ["estimation", "COCOMO", "function point", "WBS", "Gantt chart"]
+        },
+        {
+          "id": "st-02",
+          "title": "Risk Management",
+          "contentPath": "content/unit-06/chapter-05/risk-management.md",
+          "keywords": ["risk identification", "risk analysis", "risk mitigation"]
+        },
+        {
+          "id": "st-03",
+          "title": "LOC and Function Point Estimation",
+          "contentPath": "content/unit-06/chapter-05/loc-function-point.md",
+          "keywords": ["LOC", "KLOC", "function point", "FPA", "estimation", "productivity"]
+        }
+      ]
+    },
+    {
+      "id": "ch-06",
+      "number": 6,
+      "title": "Software Quality",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Quality Assurance",
+          "contentPath": "content/unit-06/chapter-06/quality.md",
+          "keywords": ["SQA", "CMM", "ISO 9001", "metrics", "code review"]
+        },
+        {
+          "id": "st-02",
+          "title": "McCall Quality Factors",
+          "contentPath": "content/unit-06/chapter-06/mccall-quality.md",
+          "keywords": ["McCall", "quality factors", "product operation", "product revision", "product transition"]
+        },
+        {
+          "id": "st-03",
+          "title": "ISO 9126 Quality Model",
+          "contentPath": "content/unit-06/chapter-06/iso-9126.md",
+          "keywords": ["ISO 9126", "quality model", "functionality", "reliability", "usability", "efficiency"]
+        }
+      ]
+    },
+    {
+      "id": "ch-07",
+      "number": 7,
+      "title": "Software Configuration Management",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Version Control",
+          "contentPath": "content/unit-06/chapter-07/version-control.md",
+          "keywords": ["version control", "Git", "SVN", "branching", "merging", "repository"]
+        },
+        {
+          "id": "st-02",
+          "title": "Change Control",
+          "contentPath": "content/unit-06/chapter-07/change-control.md",
+          "keywords": ["change control", "CCB", "change request", "baseline", "configuration item"]
+        },
+        {
+          "id": "st-03",
+          "title": "Software Reuse",
+          "contentPath": "content/unit-06/chapter-07/software-reuse.md",
+          "keywords": ["reuse", "reusability", "library", "framework", "component", "design patterns"]
+        },
+        {
+          "id": "st-04",
+          "title": "Reverse Engineering",
+          "contentPath": "content/unit-06/chapter-07/reverse-engineering.md",
+          "keywords": ["reverse engineering", "reengineering", "restructuring", "legacy system", "program understanding"]
+        }
+      ]
+    }
+  ]
+}

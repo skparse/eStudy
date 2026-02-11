@@ -1,0 +1,292 @@
+{
+  "unitId": "unit-07",
+  "unitTitle": "Data Structures and Algorithms",
+  "chapters": [
+    {
+      "id": "ch-01",
+      "number": 1,
+      "title": "Linear Data Structures",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Arrays",
+          "contentPath": "content/unit-07/chapter-01/arrays.md",
+          "keywords": ["array", "1D array", "2D array", "sparse matrix"]
+        },
+        {
+          "id": "st-02",
+          "title": "Stacks",
+          "contentPath": "content/unit-07/chapter-01/stacks.md",
+          "keywords": ["stack", "LIFO", "push", "pop", "infix", "postfix"]
+        },
+        {
+          "id": "st-03",
+          "title": "Queues",
+          "contentPath": "content/unit-07/chapter-01/queues.md",
+          "keywords": ["queue", "FIFO", "circular queue", "deque", "priority queue"]
+        },
+        {
+          "id": "st-04",
+          "title": "Linked Lists",
+          "contentPath": "content/unit-07/chapter-01/linked-lists.md",
+          "keywords": ["singly linked", "doubly linked", "circular", "node", "pointer"]
+        }
+      ]
+    },
+    {
+      "id": "ch-02",
+      "number": 2,
+      "title": "Trees",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Binary Trees",
+          "contentPath": "content/unit-07/chapter-02/binary-trees.md",
+          "keywords": ["binary tree", "traversal", "inorder", "preorder", "postorder"]
+        },
+        {
+          "id": "st-02",
+          "title": "Binary Search Trees",
+          "contentPath": "content/unit-07/chapter-02/bst.md",
+          "keywords": ["BST", "search", "insert", "delete", "balanced"]
+        },
+        {
+          "id": "st-03",
+          "title": "AVL Trees",
+          "contentPath": "content/unit-07/chapter-02/avl.md",
+          "keywords": ["AVL", "balance factor", "rotation", "self-balancing"]
+        },
+        {
+          "id": "st-04",
+          "title": "B-Trees and B+ Trees",
+          "contentPath": "content/unit-07/chapter-02/b-trees.md",
+          "keywords": ["B-tree", "B+ tree", "multiway search tree", "disk access"]
+        },
+        {
+          "id": "st-05",
+          "title": "Heaps",
+          "contentPath": "content/unit-07/chapter-02/heaps.md",
+          "keywords": ["heap", "min heap", "max heap", "heapify", "heap sort"]
+        },
+        {
+          "id": "st-06",
+          "title": "Threaded Binary Trees",
+          "contentPath": "content/unit-07/chapter-02/threaded-binary-trees.md",
+          "keywords": ["threaded tree", "inorder threading", "one-way threading", "two-way threading"]
+        },
+        {
+          "id": "st-07",
+          "title": "B* Trees",
+          "contentPath": "content/unit-07/chapter-02/b-star-trees.md",
+          "keywords": ["B* tree", "two-to-three split", "space utilization", "minimum fill factor"]
+        }
+      ]
+    },
+    {
+      "id": "ch-03",
+      "number": 3,
+      "title": "Graphs",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Graph Representations",
+          "contentPath": "content/unit-07/chapter-03/graph-representation.md",
+          "keywords": ["adjacency matrix", "adjacency list", "incidence matrix"]
+        },
+        {
+          "id": "st-02",
+          "title": "Graph Traversals",
+          "contentPath": "content/unit-07/chapter-03/graph-traversal.md",
+          "keywords": ["BFS", "DFS", "connected components", "topological sort"]
+        },
+        {
+          "id": "st-03",
+          "title": "Shortest Path Algorithms",
+          "contentPath": "content/unit-07/chapter-03/shortest-path.md",
+          "keywords": ["Dijkstra", "Bellman-Ford", "Floyd-Warshall", "A*"]
+        },
+        {
+          "id": "st-04",
+          "title": "Minimum Spanning Tree",
+          "contentPath": "content/unit-07/chapter-03/mst.md",
+          "keywords": ["Prim", "Kruskal", "spanning tree", "greedy"]
+        }
+      ]
+    },
+    {
+      "id": "ch-04",
+      "number": 4,
+      "title": "Hashing",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Hash Tables",
+          "contentPath": "content/unit-07/chapter-04/hashing.md",
+          "keywords": ["hash function", "collision", "chaining", "open addressing", "load factor"]
+        }
+      ]
+    },
+    {
+      "id": "ch-05",
+      "number": 5,
+      "title": "Searching and Sorting",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Searching Algorithms",
+          "contentPath": "content/unit-07/chapter-05/searching.md",
+          "keywords": ["linear search", "binary search", "interpolation search"]
+        },
+        {
+          "id": "st-02",
+          "title": "Sorting Algorithms",
+          "contentPath": "content/unit-07/chapter-05/sorting.md",
+          "keywords": ["bubble sort", "selection sort", "insertion sort", "merge sort", "quick sort"]
+        },
+        {
+          "id": "st-03",
+          "title": "Advanced Sorting",
+          "contentPath": "content/unit-07/chapter-05/advanced-sorting.md",
+          "keywords": ["heap sort", "radix sort", "counting sort", "bucket sort"]
+        }
+      ]
+    },
+    {
+      "id": "ch-06",
+      "number": 6,
+      "title": "Algorithm Design Techniques",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Algorithm Analysis",
+          "contentPath": "content/unit-07/chapter-06/analysis.md",
+          "keywords": ["time complexity", "space complexity", "Big O", "Big Omega", "Big Theta"]
+        },
+        {
+          "id": "st-02",
+          "title": "Divide and Conquer",
+          "contentPath": "content/unit-07/chapter-06/divide-conquer.md",
+          "keywords": ["divide and conquer", "merge sort", "quick sort", "binary search"]
+        },
+        {
+          "id": "st-03",
+          "title": "Greedy Algorithms",
+          "contentPath": "content/unit-07/chapter-06/greedy.md",
+          "keywords": ["greedy", "activity selection", "fractional knapsack", "Huffman coding"]
+        },
+        {
+          "id": "st-04",
+          "title": "Dynamic Programming",
+          "contentPath": "content/unit-07/chapter-06/dynamic-programming.md",
+          "keywords": ["DP", "memoization", "tabulation", "0/1 knapsack", "LCS", "LIS"]
+        },
+        {
+          "id": "st-05",
+          "title": "Backtracking",
+          "contentPath": "content/unit-07/chapter-06/backtracking.md",
+          "keywords": ["backtracking", "N-queens", "subset sum", "graph coloring"]
+        },
+        {
+          "id": "st-06",
+          "title": "Branch and Bound",
+          "contentPath": "content/unit-07/chapter-06/branch-and-bound.md",
+          "keywords": ["branch and bound", "bounding function", "state space tree", "traveling salesman", "0/1 knapsack"]
+        }
+      ]
+    },
+    {
+      "id": "ch-07",
+      "number": 7,
+      "title": "Lower Bound Theory",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Comparison Trees",
+          "contentPath": "content/unit-07/chapter-07/comparison-trees.md",
+          "keywords": ["decision tree", "comparison tree", "lower bound", "sorting lower bound", "searching lower bound"]
+        },
+        {
+          "id": "st-02",
+          "title": "Lower Bounds through Reductions",
+          "contentPath": "content/unit-07/chapter-07/lower-bounds-reductions.md",
+          "keywords": ["reduction", "lower bound", "problem transformation", "element uniqueness", "convex hull"]
+        }
+      ]
+    },
+    {
+      "id": "ch-08",
+      "number": 8,
+      "title": "Complexity Theory",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "P and NP Classes",
+          "contentPath": "content/unit-07/chapter-08/p-and-np.md",
+          "keywords": ["P class", "NP class", "polynomial time", "non-deterministic", "verification"]
+        },
+        {
+          "id": "st-02",
+          "title": "NP-Completeness",
+          "contentPath": "content/unit-07/chapter-08/np-completeness.md",
+          "keywords": ["NP-complete", "NP-hard", "Cook's theorem", "SAT", "3-SAT"]
+        },
+        {
+          "id": "st-03",
+          "title": "Reducibility",
+          "contentPath": "content/unit-07/chapter-08/reducibility.md",
+          "keywords": ["polynomial reduction", "Karp reduction", "problem transformation", "proof technique"]
+        }
+      ]
+    },
+    {
+      "id": "ch-09",
+      "number": 9,
+      "title": "Selected Topics",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Number Theoretic Algorithms",
+          "contentPath": "content/unit-07/chapter-09/number-theoretic.md",
+          "keywords": ["GCD", "modular arithmetic", "primality testing", "RSA", "Euclidean algorithm"]
+        },
+        {
+          "id": "st-02",
+          "title": "String Matching Algorithms",
+          "contentPath": "content/unit-07/chapter-09/string-matching.md",
+          "keywords": ["naive matching", "Rabin-Karp", "KMP", "Boyer-Moore", "pattern matching"]
+        },
+        {
+          "id": "st-03",
+          "title": "Fast Fourier Transform",
+          "contentPath": "content/unit-07/chapter-09/fft.md",
+          "keywords": ["FFT", "DFT", "polynomial multiplication", "Cooley-Tukey", "signal processing"]
+        }
+      ]
+    },
+    {
+      "id": "ch-10",
+      "number": 10,
+      "title": "Advanced Algorithms",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Parallel Algorithms",
+          "contentPath": "content/unit-07/chapter-10/parallel-algorithms.md",
+          "keywords": ["PRAM", "parallel sorting", "parallel prefix", "speedup", "efficiency"]
+        },
+        {
+          "id": "st-02",
+          "title": "Approximation Algorithms",
+          "contentPath": "content/unit-07/chapter-10/approximation-algorithms.md",
+          "keywords": ["approximation ratio", "vertex cover", "TSP approximation", "set cover"]
+        },
+        {
+          "id": "st-03",
+          "title": "Randomized Algorithms",
+          "contentPath": "content/unit-07/chapter-10/randomized-algorithms.md",
+          "keywords": ["Las Vegas", "Monte Carlo", "randomized quicksort", "primality testing"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "unitId": "unit-08",
+  "unitTitle": "Theory of Computation and Compilers",
+  "chapters": [
+    {
+      "id": "ch-01",
+      "number": 1,
+      "title": "Automata Theory",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Finite Automata",
+          "contentPath": "content/unit-08/chapter-01/finite-automata.md",
+          "keywords": ["DFA", "NFA", "state diagram", "transition table", "epsilon closure"]
+        },
+        {
+          "id": "st-02",
+          "title": "Regular Expressions",
+          "contentPath": "content/unit-08/chapter-01/regular-expressions.md",
+          "keywords": ["regex", "regular language", "Kleene star", "pumping lemma"]
+        },
+        {
+          "id": "st-03",
+          "title": "DFA and NFA Equivalence",
+          "contentPath": "content/unit-08/chapter-01/dfa-nfa.md",
+          "keywords": ["conversion", "subset construction", "epsilon NFA"]
+        },
+        {
+          "id": "st-04",
+          "title": "Formal Language Basics",
+          "contentPath": "content/unit-08/chapter-01/formal-language-basics.md",
+          "keywords": ["alphabet", "string", "language", "operations", "closure", "concatenation"]
+        },
+        {
+          "id": "st-05",
+          "title": "Pumping Lemma for Regular Languages",
+          "contentPath": "content/unit-08/chapter-01/pumping-lemma.md",
+          "keywords": ["pumping lemma", "regular languages", "proof technique", "non-regular"]
+        }
+      ]
+    },
+    {
+      "id": "ch-02",
+      "number": 2,
+      "title": "Context-Free Languages",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Context-Free Grammars",
+          "contentPath": "content/unit-08/chapter-02/cfg.md",
+          "keywords": ["CFG", "derivation", "parse tree", "ambiguity"]
+        },
+        {
+          "id": "st-02",
+          "title": "Pushdown Automata",
+          "contentPath": "content/unit-08/chapter-02/pda.md",
+          "keywords": ["PDA", "stack", "acceptance by final state", "acceptance by empty stack"]
+        },
+        {
+          "id": "st-03",
+          "title": "CFG Simplification",
+          "contentPath": "content/unit-08/chapter-02/cfg-simplification.md",
+          "keywords": ["CNF", "GNF", "useless symbols", "unit productions", "null productions"]
+        }
+      ]
+    },
+    {
+      "id": "ch-03",
+      "number": 3,
+      "title": "Turing Machines",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Turing Machine Basics",
+          "contentPath": "content/unit-08/chapter-03/turing-machine.md",
+          "keywords": ["Turing machine", "tape", "head", "halting problem"]
+        },
+        {
+          "id": "st-02",
+          "title": "Decidability",
+          "contentPath": "content/unit-08/chapter-03/decidability.md",
+          "keywords": ["decidable", "undecidable", "recursive", "recursively enumerable"]
+        },
+        {
+          "id": "st-03",
+          "title": "Post Correspondence Problem",
+          "contentPath": "content/unit-08/chapter-03/post-correspondence.md",
+          "keywords": ["PCP", "undecidable", "reduction", "dominos"]
+        },
+        {
+          "id": "st-04",
+          "title": "Chomsky Hierarchy",
+          "contentPath": "content/unit-08/chapter-03/chomsky-hierarchy.md",
+          "keywords": ["Type 0", "Type 1", "Type 2", "Type 3", "grammar hierarchy", "language classes"]
+        }
+      ]
+    },
+    {
+      "id": "ch-04",
+      "number": 4,
+      "title": "Compiler Design Basics",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Compiler Phases",
+          "contentPath": "content/unit-08/chapter-04/compiler-phases.md",
+          "keywords": ["lexical analysis", "syntax analysis", "semantic analysis", "code generation"]
+        },
+        {
+          "id": "st-02",
+          "title": "Lexical Analysis",
+          "contentPath": "content/unit-08/chapter-04/lexical-analysis.md",
+          "keywords": ["scanner", "token", "lexeme", "pattern", "lex"]
+        }
+      ]
+    },
+    {
+      "id": "ch-05",
+      "number": 5,
+      "title": "Parsing",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Top-Down Parsing",
+          "contentPath": "content/unit-08/chapter-05/top-down.md",
+          "keywords": ["recursive descent", "LL(1)", "FIRST", "FOLLOW", "predictive parsing"]
+        },
+        {
+          "id": "st-02",
+          "title": "Bottom-Up Parsing",
+          "contentPath": "content/unit-08/chapter-05/bottom-up.md",
+          "keywords": ["shift-reduce", "LR(0)", "SLR", "CLR", "LALR"]
+        }
+      ]
+    },
+    {
+      "id": "ch-06",
+      "number": 6,
+      "title": "Code Generation and Optimization",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Intermediate Code",
+          "contentPath": "content/unit-08/chapter-06/intermediate-code.md",
+          "keywords": ["three-address code", "quadruple", "triple", "syntax tree"]
+        },
+        {
+          "id": "st-02",
+          "title": "Code Optimization",
+          "contentPath": "content/unit-08/chapter-06/optimization.md",
+          "keywords": ["optimization", "dead code", "loop optimization", "common subexpression"]
+        }
+      ]
+    },
+    {
+      "id": "ch-07",
+      "number": 7,
+      "title": "Semantic Analysis",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Attribute Grammars",
+          "contentPath": "content/unit-08/chapter-07/attribute-grammars.md",
+          "keywords": ["synthesized attributes", "inherited attributes", "attribute evaluation", "dependency graph"]
+        },
+        {
+          "id": "st-02",
+          "title": "Syntax Directed Definitions",
+          "contentPath": "content/unit-08/chapter-07/syntax-directed-definitions.md",
+          "keywords": ["SDD", "semantic rules", "annotated parse tree", "S-attributed", "L-attributed"]
+        },
+        {
+          "id": "st-03",
+          "title": "Type Checking",
+          "contentPath": "content/unit-08/chapter-07/type-checking.md",
+          "keywords": ["type system", "type inference", "type coercion", "polymorphism", "overloading"]
+        }
+      ]
+    },
+    {
+      "id": "ch-08",
+      "number": 8,
+      "title": "Run Time System",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Storage Organization",
+          "contentPath": "content/unit-08/chapter-08/storage-organization.md",
+          "keywords": ["stack", "heap", "static area", "code area", "memory layout"]
+        },
+        {
+          "id": "st-02",
+          "title": "Activation Records",
+          "contentPath": "content/unit-08/chapter-08/activation-records.md",
+          "keywords": ["stack frame", "control link", "access link", "return address", "saved registers"]
+        },
+        {
+          "id": "st-03",
+          "title": "Parameter Passing",
+          "contentPath": "content/unit-08/chapter-08/parameter-passing.md",
+          "keywords": ["call by value", "call by reference", "call by name", "call by value-result"]
+        },
+        {
+          "id": "st-04",
+          "title": "Symbol Table",
+          "contentPath": "content/unit-08/chapter-08/symbol-table.md",
+          "keywords": ["symbol table", "hash table", "scope", "identifier", "data structure"]
+        }
+      ]
+    }
+  ]
+}

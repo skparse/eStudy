@@ -1,0 +1,245 @@
+{
+  "unitId": "unit-02",
+  "unitTitle": "Computer System Architecture",
+  "chapters": [
+    {
+      "id": "ch-01",
+      "number": 1,
+      "title": "Digital Logic Design",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Boolean Algebra",
+          "contentPath": "content/unit-02/chapter-01/boolean-algebra.md",
+          "keywords": ["boolean", "logic gates", "AND", "OR", "NOT", "XOR"]
+        },
+        {
+          "id": "st-02",
+          "title": "Combinational Circuits",
+          "contentPath": "content/unit-02/chapter-01/combinational.md",
+          "keywords": ["multiplexer", "decoder", "encoder", "adder", "comparator"]
+        },
+        {
+          "id": "st-03",
+          "title": "Sequential Circuits",
+          "contentPath": "content/unit-02/chapter-01/sequential.md",
+          "keywords": ["flip-flop", "register", "counter", "state machine"]
+        }
+      ]
+    },
+    {
+      "id": "ch-02",
+      "number": 2,
+      "title": "Data Representation",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Number Systems and Conversions",
+          "contentPath": "content/unit-02/chapter-02/number-systems.md",
+          "keywords": ["binary", "octal", "decimal", "hexadecimal", "conversion", "radix"]
+        },
+        {
+          "id": "st-02",
+          "title": "Complements",
+          "contentPath": "content/unit-02/chapter-02/complements.md",
+          "keywords": ["1s complement", "2s complement", "9s complement", "10s complement", "signed numbers"]
+        },
+        {
+          "id": "st-03",
+          "title": "Fixed and Floating Point",
+          "contentPath": "content/unit-02/chapter-02/fixed-floating-point.md",
+          "keywords": ["fixed point", "floating point", "IEEE 754", "mantissa", "exponent", "normalization"]
+        },
+        {
+          "id": "st-04",
+          "title": "Computer Arithmetic",
+          "contentPath": "content/unit-02/chapter-02/computer-arithmetic.md",
+          "keywords": ["addition", "subtraction", "multiplication", "division", "overflow", "carry"]
+        }
+      ]
+    },
+    {
+      "id": "ch-03",
+      "number": 3,
+      "title": "Register Transfer and Microoperations",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Register Transfer Language",
+          "contentPath": "content/unit-02/chapter-03/register-transfer.md",
+          "keywords": ["RTL", "register transfer", "bus", "three-state", "memory transfer"]
+        },
+        {
+          "id": "st-02",
+          "title": "Microoperations",
+          "contentPath": "content/unit-02/chapter-03/microoperations.md",
+          "keywords": ["arithmetic", "logic", "shift", "microoperations", "ALU"]
+        }
+      ]
+    },
+    {
+      "id": "ch-04",
+      "number": 4,
+      "title": "Basic Computer Organization",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Stored Program Concept",
+          "contentPath": "content/unit-02/chapter-04/stored-program.md",
+          "keywords": ["von Neumann", "Harvard", "stored program", "program counter", "instruction register"]
+        },
+        {
+          "id": "st-02",
+          "title": "Instruction Cycle",
+          "contentPath": "content/unit-02/chapter-04/instruction-cycle.md",
+          "keywords": ["fetch", "decode", "execute", "instruction cycle", "machine cycle"]
+        },
+        {
+          "id": "st-03",
+          "title": "Timing and Control",
+          "contentPath": "content/unit-02/chapter-04/timing-control.md",
+          "keywords": ["hardwired control", "timing signals", "control unit", "clock", "sequencer"]
+        }
+      ]
+    },
+    {
+      "id": "ch-05",
+      "number": 5,
+      "title": "Assembly Language Programming",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Machine and Assembly Language",
+          "contentPath": "content/unit-02/chapter-05/assembly-language.md",
+          "keywords": ["machine language", "assembly", "mnemonics", "assembler", "opcode", "operand"]
+        },
+        {
+          "id": "st-02",
+          "title": "Subroutines and Program Loops",
+          "contentPath": "content/unit-02/chapter-05/subroutines-loops.md",
+          "keywords": ["subroutine", "loop", "stack", "call", "return", "nested"]
+        }
+      ]
+    },
+    {
+      "id": "ch-06",
+      "number": 6,
+      "title": "Microprogrammed Control",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Control Memory",
+          "contentPath": "content/unit-02/chapter-06/control-memory.md",
+          "keywords": ["control memory", "microinstruction", "microprogram", "control word", "firmware"]
+        },
+        {
+          "id": "st-02",
+          "title": "Address Sequencing",
+          "contentPath": "content/unit-02/chapter-06/address-sequencing.md",
+          "keywords": ["address sequencing", "conditional branch", "mapping", "subroutine call", "microaddress"]
+        }
+      ]
+    },
+    {
+      "id": "ch-07",
+      "number": 7,
+      "title": "Computer Organization",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "CPU Architecture",
+          "contentPath": "content/unit-02/chapter-07/cpu-architecture.md",
+          "keywords": ["ALU", "control unit", "registers", "data path"]
+        },
+        {
+          "id": "st-02",
+          "title": "Instruction Set Architecture",
+          "contentPath": "content/unit-02/chapter-07/isa.md",
+          "keywords": ["RISC", "CISC", "instruction format", "addressing modes"]
+        }
+      ]
+    },
+    {
+      "id": "ch-08",
+      "number": 8,
+      "title": "Memory Organization",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Memory Hierarchy",
+          "contentPath": "content/unit-02/chapter-08/memory-hierarchy.md",
+          "keywords": ["cache", "RAM", "ROM", "virtual memory"]
+        },
+        {
+          "id": "st-02",
+          "title": "Cache Memory",
+          "contentPath": "content/unit-02/chapter-08/cache.md",
+          "keywords": ["cache", "hit", "miss", "mapping", "replacement policy"]
+        }
+      ]
+    },
+    {
+      "id": "ch-09",
+      "number": 9,
+      "title": "I/O Organization",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "I/O Techniques",
+          "contentPath": "content/unit-02/chapter-09/io-techniques.md",
+          "keywords": ["programmed IO", "interrupt", "DMA", "bus"]
+        }
+      ]
+    },
+    {
+      "id": "ch-10",
+      "number": 10,
+      "title": "Pipelining",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Pipeline Architecture",
+          "contentPath": "content/unit-02/chapter-10/pipeline.md",
+          "keywords": ["pipeline", "hazard", "stall", "forwarding", "branch prediction"]
+        },
+        {
+          "id": "st-02",
+          "title": "Vector Processing",
+          "contentPath": "content/unit-02/chapter-10/vector-processing.md",
+          "keywords": ["vector", "SIMD", "vector registers", "pipelining", "chaining"]
+        },
+        {
+          "id": "st-03",
+          "title": "Array Processors",
+          "contentPath": "content/unit-02/chapter-10/array-processors.md",
+          "keywords": ["array processor", "SIMD", "parallel processing", "interconnection", "mesh"]
+        }
+      ]
+    },
+    {
+      "id": "ch-11",
+      "number": 11,
+      "title": "Multiprocessors",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Multiprocessor Architecture",
+          "contentPath": "content/unit-02/chapter-11/multiprocessor-architecture.md",
+          "keywords": ["multiprocessor", "SMP", "NUMA", "UMA", "shared memory", "distributed"]
+        },
+        {
+          "id": "st-02",
+          "title": "Cache Coherence",
+          "contentPath": "content/unit-02/chapter-11/cache-coherence.md",
+          "keywords": ["cache coherence", "MESI", "snooping", "directory", "write-through", "write-back"]
+        },
+        {
+          "id": "st-03",
+          "title": "Multicore Processors",
+          "contentPath": "content/unit-02/chapter-11/multicore.md",
+          "keywords": ["multicore", "CMP", "thread", "parallel", "homogeneous", "heterogeneous"]
+        }
+      ]
+    }
+  ]
+}

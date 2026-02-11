@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /b \"C:\\\\Playground\\\\eStudy\")",
+      "WebFetch(domain:www.geeksforgeeks.org)",
+      "WebFetch(domain:www.tutorialspoint.com)",
+      "Bash(ls -la \"C:\\\\Playground\\\\eStudy\\\\content\\\\unit-02\"\" 2>/dev/null || echo \"Directory does not exist yet \")",
+      "Bash(ls -la \"C:\\\\Playground\\\\eStudy\\\\content\\\\unit-04\"\" 2>/dev/null || echo \"Directory may not exist \")",
+      "Bash(ls -la \"C:\\\\Playground\\\\eStudy\\\\content\\\\unit-08\\\\chapter-01\"\" && ls -la \"C:PlaygroundeStudycontentunit-08chapter-02\"\")",
+      "Bash(ls -la \"C:\\\\Playground\\\\eStudy\\\\content\\\\unit-08\\\\chapter-03\"\" && ls -la \"C:PlaygroundeStudycontentunit-08chapter-04\"\")",
+      "Bash(ls -la \"C:\\\\Playground\\\\eStudy\\\\content\\\\unit-08\\\\chapter-05\"\" && ls -la \"C:PlaygroundeStudycontentunit-08chapter-06\"\")",
+      "Bash(pdftotext \"C:\\\\Playground\\\\eStudy\\\\docs\\\\Computer Science and Applications_English Only.pdf\" -)"
+    ]
+  }
+}

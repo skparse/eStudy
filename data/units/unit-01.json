@@ -1,0 +1,253 @@
+{
+  "unitId": "unit-01",
+  "unitTitle": "Discrete Structures and Optimization",
+  "chapters": [
+    {
+      "id": "ch-01",
+      "number": 1,
+      "title": "Sets, Relations and Functions",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Set Theory Basics",
+          "contentPath": "content/unit-01/chapter-01/set-theory.md",
+          "keywords": ["sets", "subsets", "power set", "operations", "venn diagram"]
+        },
+        {
+          "id": "st-02",
+          "title": "Relations and Properties",
+          "contentPath": "content/unit-01/chapter-01/relations.md",
+          "keywords": ["reflexive", "symmetric", "transitive", "equivalence", "partial order"]
+        },
+        {
+          "id": "st-03",
+          "title": "Functions",
+          "contentPath": "content/unit-01/chapter-01/functions.md",
+          "keywords": ["injective", "surjective", "bijective", "inverse", "composition"]
+        },
+        {
+          "id": "st-04",
+          "title": "Equivalence Relations",
+          "contentPath": "content/unit-01/chapter-01/equivalence-relations.md",
+          "keywords": ["equivalence relation", "equivalence class", "partition", "reflexive", "symmetric", "transitive"]
+        },
+        {
+          "id": "st-05",
+          "title": "Partial Ordering",
+          "contentPath": "content/unit-01/chapter-01/partial-ordering.md",
+          "keywords": ["partial order", "poset", "Hasse diagram", "lattice", "total order", "well-ordering"]
+        }
+      ]
+    },
+    {
+      "id": "ch-02",
+      "number": 2,
+      "title": "Mathematical Logic",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Propositional Logic",
+          "contentPath": "content/unit-01/chapter-02/propositional-logic.md",
+          "keywords": ["proposition", "connectives", "truth table", "tautology", "contradiction", "AND", "OR", "NOT"]
+        },
+        {
+          "id": "st-02",
+          "title": "Propositional Equivalences",
+          "contentPath": "content/unit-01/chapter-02/propositional-equivalences.md",
+          "keywords": ["equivalence", "De Morgan", "distributive", "identity", "idempotent", "absorption"]
+        },
+        {
+          "id": "st-03",
+          "title": "Normal Forms",
+          "contentPath": "content/unit-01/chapter-02/normal-forms.md",
+          "keywords": ["CNF", "DNF", "conjunctive", "disjunctive", "minterm", "maxterm"]
+        },
+        {
+          "id": "st-04",
+          "title": "Predicates and Quantifiers",
+          "contentPath": "content/unit-01/chapter-02/predicates-quantifiers.md",
+          "keywords": ["predicate", "universal quantifier", "existential quantifier", "domain", "free variable"]
+        },
+        {
+          "id": "st-05",
+          "title": "Nested Quantifiers",
+          "contentPath": "content/unit-01/chapter-02/nested-quantifiers.md",
+          "keywords": ["nested", "order of quantifiers", "multiple variables", "negation"]
+        },
+        {
+          "id": "st-06",
+          "title": "Rules of Inference",
+          "contentPath": "content/unit-01/chapter-02/rules-of-inference.md",
+          "keywords": ["modus ponens", "modus tollens", "hypothetical syllogism", "disjunctive syllogism", "resolution"]
+        }
+      ]
+    },
+    {
+      "id": "ch-03",
+      "number": 3,
+      "title": "Groups, Rings and Fields",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Groups",
+          "contentPath": "content/unit-01/chapter-03/groups.md",
+          "keywords": ["group", "subgroup", "cyclic", "permutation", "abelian"]
+        },
+        {
+          "id": "st-02",
+          "title": "Rings and Fields",
+          "contentPath": "content/unit-01/chapter-03/rings-fields.md",
+          "keywords": ["ring", "field", "integral domain", "polynomial ring"]
+        },
+        {
+          "id": "st-03",
+          "title": "Subgroups and Semi Groups",
+          "contentPath": "content/unit-01/chapter-03/subgroups.md",
+          "keywords": ["subgroup", "semigroup", "monoid", "coset", "Lagrange theorem", "normal subgroup"]
+        },
+        {
+          "id": "st-04",
+          "title": "Isomorphism and Homomorphism",
+          "contentPath": "content/unit-01/chapter-03/isomorphism.md",
+          "keywords": ["isomorphism", "homomorphism", "kernel", "automorphism", "endomorphism"]
+        }
+      ]
+    },
+    {
+      "id": "ch-04",
+      "number": 4,
+      "title": "Combinatorics",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Counting Principles",
+          "contentPath": "content/unit-01/chapter-04/counting.md",
+          "keywords": ["permutation", "combination", "pigeonhole", "inclusion-exclusion"]
+        },
+        {
+          "id": "st-02",
+          "title": "Recurrence Relations",
+          "contentPath": "content/unit-01/chapter-04/recurrence.md",
+          "keywords": ["recurrence", "homogeneous", "fibonacci", "generating function"]
+        },
+        {
+          "id": "st-03",
+          "title": "Pigeonhole Principle",
+          "contentPath": "content/unit-01/chapter-04/pigeonhole.md",
+          "keywords": ["pigeonhole", "generalized pigeonhole", "Dirichlet principle", "counting argument"]
+        },
+        {
+          "id": "st-04",
+          "title": "Inclusion-Exclusion Principle",
+          "contentPath": "content/unit-01/chapter-04/inclusion-exclusion.md",
+          "keywords": ["inclusion-exclusion", "derangement", "Euler totient", "counting", "union"]
+        },
+        {
+          "id": "st-05",
+          "title": "Mathematical Induction",
+          "contentPath": "content/unit-01/chapter-04/mathematical-induction.md",
+          "keywords": ["induction", "base case", "inductive step", "strong induction", "well-ordering"]
+        },
+        {
+          "id": "st-06",
+          "title": "Probability and Bayes Theorem",
+          "contentPath": "content/unit-01/chapter-04/probability.md",
+          "keywords": ["probability", "Bayes theorem", "conditional probability", "independent events", "random variable"]
+        }
+      ]
+    },
+    {
+      "id": "ch-05",
+      "number": 5,
+      "title": "Graph Theory",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Graph Basics",
+          "contentPath": "content/unit-01/chapter-05/graph-basics.md",
+          "keywords": ["graph", "vertex", "edge", "degree", "path", "cycle"]
+        },
+        {
+          "id": "st-02",
+          "title": "Trees",
+          "contentPath": "content/unit-01/chapter-05/trees.md",
+          "keywords": ["tree", "spanning tree", "binary tree", "traversal"]
+        },
+        {
+          "id": "st-03",
+          "title": "Graph Algorithms",
+          "contentPath": "content/unit-01/chapter-05/graph-algorithms.md",
+          "keywords": ["BFS", "DFS", "shortest path", "minimum spanning tree"]
+        },
+        {
+          "id": "st-04",
+          "title": "Eulerian and Hamiltonian Paths",
+          "contentPath": "content/unit-01/chapter-05/eulerian-hamiltonian.md",
+          "keywords": ["Eulerian path", "Eulerian circuit", "Hamiltonian path", "Hamiltonian cycle", "Konigsberg"]
+        },
+        {
+          "id": "st-05",
+          "title": "Graph Coloring",
+          "contentPath": "content/unit-01/chapter-05/graph-coloring.md",
+          "keywords": ["chromatic number", "vertex coloring", "edge coloring", "bipartite", "four color theorem"]
+        },
+        {
+          "id": "st-06",
+          "title": "Planar Graphs",
+          "contentPath": "content/unit-01/chapter-05/planar-graphs.md",
+          "keywords": ["planar graph", "Euler formula", "Kuratowski theorem", "K5", "K3,3", "dual graph"]
+        }
+      ]
+    },
+    {
+      "id": "ch-06",
+      "number": 6,
+      "title": "Linear Programming",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "LP Fundamentals",
+          "contentPath": "content/unit-01/chapter-06/lp-basics.md",
+          "keywords": ["linear programming", "objective function", "constraints", "feasible region"]
+        },
+        {
+          "id": "st-02",
+          "title": "Simplex Method",
+          "contentPath": "content/unit-01/chapter-06/simplex.md",
+          "keywords": ["simplex", "pivot", "tableau", "optimal solution"]
+        },
+        {
+          "id": "st-03",
+          "title": "Transportation and Assignment",
+          "contentPath": "content/unit-01/chapter-06/transportation-assignment.md",
+          "keywords": ["transportation problem", "assignment problem", "Hungarian method", "NWCM", "VAM"]
+        },
+        {
+          "id": "st-04",
+          "title": "PERT-CPM",
+          "contentPath": "content/unit-01/chapter-06/pert-cpm.md",
+          "keywords": ["PERT", "CPM", "critical path", "project management", "network diagram", "slack time"]
+        }
+      ]
+    },
+    {
+      "id": "ch-07",
+      "number": 7,
+      "title": "Boolean Algebra",
+      "subtopics": [
+        {
+          "id": "st-01",
+          "title": "Boolean Functions",
+          "contentPath": "content/unit-01/chapter-07/boolean-functions.md",
+          "keywords": ["boolean function", "boolean expression", "SOP", "POS", "canonical form", "minterms", "maxterms"]
+        },
+        {
+          "id": "st-02",
+          "title": "K-Map Simplification",
+          "contentPath": "content/unit-01/chapter-07/kmap.md",
+          "keywords": ["Karnaugh map", "K-map", "simplification", "prime implicant", "don't care", "grouping"]
+        }
+      ]
+    }
+  ]
+}
